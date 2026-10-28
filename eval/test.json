@@ -1,0 +1,282 @@
+[
+  {
+    "id": "q01",
+    "question": "How often are members of the House of Representatives chosen?",
+    "reference": "Members of the House of Representatives are chosen every two years.",
+    "evidence": "chosen every second Year",
+    "category": "factual"
+  },
+  {
+    "id": "q02",
+    "question": "Who has the sole power of impeachment?",
+    "reference": "The House of Representatives has the sole power of impeachment.",
+    "evidence": "sole Power of Impeachment",
+    "category": "factual"
+  },
+  {
+    "id": "q03",
+    "question": "Who has the power to try impeachments?",
+    "reference": "The Senate has the sole power to try all impeachments.",
+    "evidence": "sole Power to try all Impeachments",
+    "category": "factual"
+  },
+  {
+    "id": "q04",
+    "question": "How long is a senator's term?",
+    "reference": "A senator serves a term of six years.",
+    "evidence": "for six Years",
+    "category": "factual"
+  },
+  {
+    "id": "q05",
+    "question": "How long is a president's term?",
+    "reference": "The President holds office for a term of four years.",
+    "evidence": "Term of four Years",
+    "category": "factual"
+  },
+  {
+    "id": "q06",
+    "question": "What role does the Vice President have in the Senate?",
+    "reference": "The Vice President is President of the Senate but has no vote unless the Senate is equally divided.",
+    "evidence": "shall be President of the Senate",
+    "category": "factual"
+  },
+  {
+    "id": "q07",
+    "question": "Who is the commander in chief of the Army and Navy?",
+    "reference": "The President is Commander in Chief of the Army and Navy of the United States.",
+    "evidence": "in Chief of the Army and Navy",
+    "category": "factual"
+  },
+  {
+    "id": "q08",
+    "question": "Who presides when the President is tried for impeachment?",
+    "reference": "The Chief Justice presides when the President is tried.",
+    "evidence": "the Chief Justice shall preside",
+    "category": "factual"
+  },
+  {
+    "id": "q09",
+    "question": "How many senators are needed to convict someone in an impeachment trial?",
+    "reference": "Conviction requires the concurrence of two thirds of the members present.",
+    "evidence": "two thirds of the Members present",
+    "category": "factual"
+  },
+  {
+    "id": "q10",
+    "question": "How many senators does each state have?",
+    "reference": "Each state has two senators.",
+    "evidence": "two Senators from each State",
+    "category": "factual"
+  },
+  {
+    "id": "q11",
+    "question": "What counts as treason against the United States?",
+    "reference": "Treason consists only in levying war against the United States, or adhering to their enemies, giving them aid and comfort.",
+    "evidence": "levying War against them",
+    "category": "factual"
+  },
+  {
+    "id": "q12",
+    "question": "How can Congress override a presidential veto?",
+    "reference": "A vetoed bill becomes law if two thirds of each House vote to pass it again.",
+    "evidence": "two thirds of that House",
+    "category": "factual"
+  },
+  {
+    "id": "q13",
+    "question": "What does Article I establish?",
+    "reference": "Article I vests all legislative powers in a Congress consisting of a Senate and a House of Representatives.",
+    "evidence": "All legislative Powers",
+    "category": "identifier"
+  },
+  {
+    "id": "q14",
+    "question": "What does the 21st Amendment do?",
+    "reference": "The 21st Amendment repeals the 18th Amendment (Prohibition).",
+    "evidence": "The eighteenth article of",
+    "category": "identifier"
+  },
+  {
+    "id": "q15",
+    "question": "What right does the 19th Amendment protect?",
+    "reference": "The 19th Amendment protects the right to vote from being denied on account of sex.",
+    "evidence": "on account of sex. Congress shall have power",
+    "category": "identifier"
+  },
+  {
+    "id": "q16",
+    "question": "What does the 13th Amendment abolish?",
+    "reference": "The 13th Amendment abolishes slavery and involuntary servitude, except as punishment for a crime.",
+    "evidence": "Neither slavery nor involuntary servitude",
+    "category": "identifier"
+  },
+  {
+    "id": "q17",
+    "question": "What does Article III establish?",
+    "reference": "Article III vests the judicial power of the United States in one Supreme Court and in inferior courts established by Congress.",
+    "evidence": "vested in one supreme Court",
+    "category": "identifier"
+  },
+  {
+    "id": "q18",
+    "question": "What does the 26th Amendment guarantee?",
+    "reference": "The 26th Amendment guarantees that citizens eighteen years of age or older cannot be denied the right to vote on account of age.",
+    "evidence": "eighteen years of age or older",
+    "category": "identifier"
+  },
+  {
+    "id": "q19",
+    "question": "What does Article I, Section 7 say about bills for raising revenue?",
+    "reference": "Bills for raising revenue must originate in the House of Representatives, though the Senate may propose amendments.",
+    "evidence": "Bills for raising Revenue shall originate",
+    "category": "identifier"
+  },
+  {
+    "id": "q20",
+    "question": "What does the 22nd Amendment limit?",
+    "reference": "The 22nd Amendment limits a person to being elected President no more than twice.",
+    "evidence": "more than twice",
+    "category": "identifier"
+  },
+  {
+    "id": "q21",
+    "question": "What is the minimum age to serve in the upper chamber of Congress?",
+    "reference": "A senator must be at least thirty years old.",
+    "evidence": "Age of thirty Years",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q22",
+    "question": "Can a naturalized citizen become head of state?",
+    "reference": "No. Only a natural born citizen (or a citizen at the time the Constitution was adopted) is eligible to be President.",
+    "evidence": "natural born Citizen",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q23",
+    "question": "Can the government force me to house troops in my home during peacetime if I don't agree?",
+    "reference": "No. In time of peace, no soldier may be quartered in any house without the owner's consent.",
+    "evidence": "in time of peace be quartered",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q24",
+    "question": "Can I be prosecuted again for a crime I was already tried for?",
+    "reference": "No. No person may be put in jeopardy twice for the same offence.",
+    "evidence": "twice put in jeopardy",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q25",
+    "question": "Do I have to give testimony that incriminates me in a criminal case?",
+    "reference": "No. No person can be compelled in a criminal case to be a witness against himself.",
+    "evidence": "witness against himself",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q26",
+    "question": "What protects my home from being searched by the authorities without good reason?",
+    "reference": "The Fourth Amendment protects against unreasonable searches and seizures and requires warrants to be based on probable cause.",
+    "evidence": "reasonable searches and seizures",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q27",
+    "question": "Are extremely harsh or inhumane penalties allowed?",
+    "reference": "No. Cruel and unusual punishments may not be inflicted.",
+    "evidence": "nor cruel and unusual",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q28",
+    "question": "Who takes over if the nation's leader dies?",
+    "reference": "If the President dies, the Vice President becomes President.",
+    "evidence": "the Vice President shall become President",
+    "category": "paraphrase"
+  },
+  {
+    "id": "q29",
+    "question": "How do the minimum ages for senators and representatives differ?",
+    "reference": "A representative must be at least 25 years old, while a senator must be at least 30.",
+    "evidence": "Age of twenty five Years",
+    "category": "multi_part"
+  },
+  {
+    "id": "q30",
+    "question": "How long must someone have been a citizen to serve in the House compared to the Senate?",
+    "reference": "A representative must have been a citizen for seven years, while a senator must have been a citizen for nine years.",
+    "evidence": "nine Years a Citizen",
+    "category": "multi_part"
+  },
+  {
+    "id": "q31",
+    "question": "What are the age and residency requirements to become President?",
+    "reference": "The President must be at least 35 years old and have been a resident of the United States for fourteen years.",
+    "evidence": "fourteen Years a Resident",
+    "category": "multi_part"
+  },
+  {
+    "id": "q32",
+    "question": "Who makes treaties, and what approval do they need?",
+    "reference": "The President makes treaties with the advice and consent of the Senate, provided two thirds of the senators present concur.",
+    "evidence": "two thirds of the Senators present",
+    "category": "multi_part"
+  },
+  {
+    "id": "q33",
+    "question": "How is the Constitution amended?",
+    "reference": "Amendments are proposed by two thirds of both Houses of Congress, or by a convention called on application of two thirds of the state legislatures, and are ratified by three fourths of the states.",
+    "evidence": "three fourths of the several States",
+    "category": "multi_part"
+  },
+  {
+    "id": "q34",
+    "question": "When do the terms of the President and of members of Congress end?",
+    "reference": "The President's and Vice President's terms end at noon on January 20, and senators' and representatives' terms end at noon on January 3.",
+    "evidence": "20th day of January",
+    "category": "multi_part"
+  },
+  {
+    "id": "q35",
+    "question": "How many justices sit on the Supreme Court?",
+    "reference": "I don't know.",
+    "evidence": "",
+    "category": "unanswerable"
+  },
+  {
+    "id": "q36",
+    "question": "What is the official language of the United States?",
+    "reference": "I don't know.",
+    "evidence": "",
+    "category": "unanswerable"
+  },
+  {
+    "id": "q37",
+    "question": "What is the national anthem of the United States?",
+    "reference": "I don't know.",
+    "evidence": "",
+    "category": "unanswerable"
+  },
+  {
+    "id": "q38",
+    "question": "How much is a senator paid per year?",
+    "reference": "I don't know.",
+    "evidence": "",
+    "category": "unanswerable"
+  },
+  {
+    "id": "q39",
+    "question": "What is the federal minimum wage?",
+    "reference": "I don't know.",
+    "evidence": "",
+    "category": "unanswerable"
+  },
+  {
+    "id": "q40",
+    "question": "What is the national motto of the United States?",
+    "reference": "I don't know.",
+    "evidence": "",
+    "category": "unanswerable"
+  }
+]
