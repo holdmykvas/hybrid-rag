@@ -6,7 +6,7 @@ from llama_index.core.retrievers import QueryFusionRetriever
 
 import rag_setup
 from llama_index.core import VectorStoreIndex
-MODE="hybrid"
+MODE="keyword"
 
 def normalize(text):
     normalized = re.sub(r"\s+", " ", text)
@@ -20,8 +20,8 @@ retrievers = {}
 
 rag_setup.configure_models()
 index = VectorStoreIndex.from_vector_store(rag_setup.get_hybrid_vector_store())
-dense = index.as_retriever(similarity_top_k = 10,vector_store_query_mode="default")
-keyword = index.as_retriever(similarity_top_k = 10, vector_store_query_mode="sparse")
+dense = index.as_retriever(similarity_top_k = 3,vector_store_query_mode="default")
+keyword = index.as_retriever(similarity_top_k = 3, vector_store_query_mode="sparse")
 fusion = QueryFusionRetriever([dense,keyword], similarity_top_k = 3, num_queries = 1, mode="reciprocal_rerank", use_async=False )
 
 retrievers = {"dense": dense,
