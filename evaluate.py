@@ -2,9 +2,11 @@ import json
 import os
 import re
 from collections import defaultdict
+from llama_index.core.retrievers import QueryFusionRetriever
 
 import rag_setup
 from llama_index.core import VectorStoreIndex
+MODE="hybrid"
 
 def normalize(text):
     normalized = re.sub(r"\s+", " ", text)
@@ -14,10 +16,19 @@ def normalize(text):
 with open("eval/test.json", "r",encoding="utf-8") as f:
     data = json.load(f)
 
-rag_setup.configure_models()
-index = VectorStoreIndex.from_vector_store(rag_setup.get_vector_store())
-retriever = index.as_retriever(similarity_top_k = 3)
+retrievers = {}
 
+rag_setup.configure_models()
+index = VectorStoreIndex.from_vector_store(rag_setup.get_hybrid_vector_store())
+dense = index.as_retriever(similarity_top_k = 10,vector_store_query_mode="default")
+keyword = index.as_retriever(similarity_top_k = 10, vector_store_query_mode="sparse")
+fusion = QueryFusionRetriever([dense,keyword], similarity_top_k = 3, num_queries = 1, mode="reciprocal_rerank", use_async=False )
+
+retrievers = {"dense": dense,
+        "keyword": keyword,
+        "hybrid": fusion}
+
+retriever = retrievers[MODE]
 records = []
 for entry in data:
     if entry["evidence"] == "":
@@ -60,5 +71,5 @@ hit_count = sum(all_hits)
 print(f"{'OVERALL':12} {hit_count}/{total}  {hit_count / total:.2f}")
 
 os.makedirs("eval/results", exist_ok=True)
-with open("eval/results/dense_baseline.json", "w",encoding="utf-8") as f:
+with open(f"eval/results/{MODE}.json", "w",encoding="utf-8") as f:
     json.dump(records, f, indent=2)

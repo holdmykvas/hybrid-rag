@@ -30,7 +30,21 @@ def get_vector_store():
         user="rag",
         password="rag",
         table_name="documents",
-        embed_dim=EMBED_DIM
+        embed_dim=EMBED_DIM,
+        hybrid_search=False,
+    )
+
+def get_hybrid_vector_store():
+    return PGVectorStore.from_params(
+        database="rag",
+        host="localhost",
+        port="5433",
+        user="rag",
+        password="rag",
+        table_name="documents_hybrid",
+        embed_dim=EMBED_DIM,
+        hybrid_search=True,
+        text_search_config="english"
     )
 
 if __name__ == "__main__":
