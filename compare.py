@@ -34,3 +34,4 @@ for key,value in groups.items():
     for qid in value:
         print(f"qid: {qid} category {before_dict[qid]["category"]} ranks {before_dict[qid]["rank"]} {after_dict[qid]["rank"]}")
 
+a

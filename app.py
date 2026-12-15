@@ -1,15 +1,14 @@
+import rag_setup
 from typing import Optional
-
 from fastapi import FastAPI
-from llama_index.core import VectorStoreIndex
+from llama_index.core.query_engine import RetrieverQueryEngine
 from pydantic import BaseModel
 
-import rag_setup
 
 rag_setup.configure_models()
-index = VectorStoreIndex.from_vector_store(rag_setup.get_vector_store())
-query_engine = index.as_query_engine(similarity_top_k = 3, text_qa_template = rag_setup.QA_PROMPT)
-
+retriever = rag_setup.build_pool_retriever(table_name="documents_hybrid_256")
+reranker = rag_setup.get_reranker()
+query_engine = RetrieverQueryEngine.from_args(retriever=retriever, node_postprocessors=[reranker], text_qa_template=rag_setup.QA_PROMPT)
 
 class Query(BaseModel):
     question: str

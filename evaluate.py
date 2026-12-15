@@ -7,10 +7,11 @@ from llama_index.core.postprocessor import SentenceTransformerRerank
 
 import rag_setup
 from llama_index.core import VectorStoreIndex
-MODE="hybrid_pool10"
+MODE=("hybrid_pool10")
 RERANK=True
 TOP_K=3
 CANDIDATES=10
+TABLE = "documents_hybrid_256"
 
 def normalize(text):
     normalized = re.sub(r"\s+", " ", text)
@@ -21,7 +22,7 @@ with open("eval/test.json", "r",encoding="utf-8") as f:
     data = json.load(f)
 
 rag_setup.configure_models()
-index = VectorStoreIndex.from_vector_store(rag_setup.get_hybrid_vector_store())
+index = VectorStoreIndex.from_vector_store(rag_setup.get_hybrid_vector_store(table_name=TABLE))
 dense = index.as_retriever(similarity_top_k =TOP_K,vector_store_query_mode="default")
 keyword = index.as_retriever(similarity_top_k = TOP_K, vector_store_query_mode="sparse")
 hybrid = QueryFusionRetriever([dense,keyword], similarity_top_k = TOP_K, num_queries = 1, mode="reciprocal_rerank", use_async=False )
@@ -89,5 +90,5 @@ if RERANK and MODE == "hybrid_pool10":
 else:
     suffix=""
 
-with open(f"eval/results/{MODE}_{suffix}.json", "w",encoding="utf-8") as f:
+with open(f"eval/results/{TABLE}_{MODE}_{suffix}.json", "w",encoding="utf-8") as f:
     json.dump(records, f, indent=2)
