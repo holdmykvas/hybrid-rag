@@ -1,7 +1,7 @@
 import json
 
-BEFORE="hybrid_pool10_"
-AFTER="hybrid_pool10_rerank"
+BEFORE="documents_hybrid_256_hybrid_pool10_rerank"
+AFTER="documents_hybrid_256_hybrid_pool10_rerank_rewrite"
 
 print()
 with open(f"eval/results/{BEFORE}.json", "r",encoding="utf-8") as f:
@@ -33,5 +33,3 @@ for key,value in groups.items():
     print(f"{key}: {len(value)}")
     for qid in value:
         print(f"qid: {qid} category {before_dict[qid]["category"]} ranks {before_dict[qid]["rank"]} {after_dict[qid]["rank"]}")
-
-a

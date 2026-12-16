@@ -1,3 +1,4 @@
+import query_rewrite
 import rag_setup
 from typing import Optional
 from fastapi import FastAPI
@@ -27,7 +28,8 @@ app = FastAPI()
 
 @app.post("/ask", response_model=AskResponse)
 def ask(request: Query):
-    response = query_engine.query(request.question)
+    rewritten_question = query_rewrite.rewrite_query((request.question))
+    response = query_engine.query(rewritten_question)
     sourcelist = []
     for node in response.source_nodes:
         source = Source(file_name=node.metadata.get("file_name"), text=node.text[:300],score=node.score)

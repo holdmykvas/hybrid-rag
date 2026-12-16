@@ -5,13 +5,16 @@ from collections import defaultdict
 from llama_index.core.retrievers import QueryFusionRetriever
 from llama_index.core.postprocessor import SentenceTransformerRerank
 
+import query_rewrite
 import rag_setup
 from llama_index.core import VectorStoreIndex
 MODE=("hybrid_pool10")
 RERANK=True
+REWRITE=True
 TOP_K=3
 CANDIDATES=10
 TABLE = "documents_hybrid_256"
+
 
 def normalize(text):
     normalized = re.sub(r"\s+", " ", text)
@@ -41,15 +44,21 @@ if RERANK:
 
 retriever = retrievers[MODE]
 records = []
+
 for entry in data:
     if entry["evidence"] == "":
         continue
+    question = entry["question"]
+    if REWRITE:
+        question = query_rewrite.rewrite_query(question)
     evidence = normalize(entry["evidence"])
     rank = None
-    results = retriever.retrieve(entry["question"])
+    results = retriever.retrieve(question)
+
+
 
     if MODE == "hybrid_pool10" and RERANK:
-        results = reranker.postprocess_nodes(results, query_str=entry["question"])
+        results = reranker.postprocess_nodes(results, query_str=question)
 
     for pos, result in enumerate(results,start=1):
         chunk_text = normalize(result.text)
@@ -90,5 +99,10 @@ if RERANK and MODE == "hybrid_pool10":
 else:
     suffix=""
 
-with open(f"eval/results/{TABLE}_{MODE}_{suffix}.json", "w",encoding="utf-8") as f:
+if REWRITE:
+    suffix_rew="rewrite"
+else:
+    suffix_rew=""
+
+with open(f"eval/results/{TABLE}_{MODE}_{suffix}_{suffix_rew}.json", "w",encoding="utf-8") as f:
     json.dump(records, f, indent=2)
