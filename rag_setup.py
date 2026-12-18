@@ -22,7 +22,7 @@ If the answer is not in the context, say "I don't know."
 
 def configure_models():
     Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-base-en-v1.5")
-    Settings.llm = Ollama(model="llama3.1", request_timeout=360.0, context_window=4096)
+    Settings.llm = Ollama(model="llama3.1", request_timeout=360.0, context_window=4096, temperature=0)
 
 
 def get_vector_store():

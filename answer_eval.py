@@ -16,17 +16,24 @@ for entry in data:
     question = query_rewrite.rewrite_query(entry["question"])
 
     start_time = time.perf_counter()
-    answer = str(query_engine.query(question))
+    response = query_engine.query(question)
+    answer = str(response)
     end_time = time.perf_counter()
 
     refused = "i don't know" in answer.lower()
     seconds = round(end_time - start_time, 1)
+
+    sourcelist = []
+    for node in response.source_nodes:
+        source = node.text
+        sourcelist.append(source)
 
     records.append({
         "id": entry["id"],
         "category": entry["category"],
         "question": entry["question"],
         "reference": entry["reference"],
+        "sources": sourcelist,
         "answer": answer,
         "refused": refused,
         "seconds": seconds,
@@ -45,5 +52,5 @@ print(f"Average time per question:       {sum(all_seconds) / len(all_seconds):.1
 
 # save
 os.makedirs("eval/results", exist_ok=True)
-with open("eval/results/answers_baseline.json", "w", encoding="utf-8") as f:
+with open("eval/results/answers_baseline_sources_v2.json", "w", encoding="utf-8") as f:
     json.dump(records, f, indent=2, ensure_ascii=False)
