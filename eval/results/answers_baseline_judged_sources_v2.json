@@ -1,0 +1,614 @@
+[
+  {
+    "id": "q01",
+    "category": "factual",
+    "question": "How often are members of the House of Representatives chosen?",
+    "reference": "Members of the House of Representatives are chosen every two years.",
+    "sources": [
+      "The Number of Representatives \nshall not exceed one for every thirty Thousand, \nbut each State shall have at Least one Rep-\nresentative; and until such enumeration shall be \nmade, the State of New Hampshire shall be enti-\ntled to chuse three, Massachusetts eight, Rhode- \nIsland and Providence Plantations one, Con-\nnecticut five, New-York six, New Jersey four, \nPennsylvania eight, Delaware one, Maryland \nsix, Virginia ten, North Carolina five, South \nCarolina five, and Georgia three. \n4 When vacancies happen in the Representation \nfrom any State, the Executive Authority thereof \nshall issue Writs of Election to fill such Vacan-\ncies. \n5 The House of Representatives shall chuse \ntheir Speaker and other Officers; and shall have \nthe sole Power of Impeachment. \nSECTION. 3. 1 The Senate of the United States \nshall be composed of two Senators from each \nState, chosen by the Legislature thereof,3 for six \nYears; and each Senator shall have one Vote.",
+      "3 This clause has been affected by clause 1 of amendment XVII. \nCONSTITUTION OF THE UNITED STATES OF AMERICA—1787 1 \nWE THE PEOPLE of the United States, in Order to \nform a more perfect Union, establish Justice, \ninsure domestic Tranquility, provide for the \ncommon defence, promote the general Welfare, \nand secure the Blessings of Liberty to our-\nselves and our Posterity, do ordain and estab-\nlish this Constitution for the United States of \nAmerica. \nARTICLE. I. \nSECTION 1. All legislative Powers herein grant-\ned shall be vested in a Congress of the United \nStates, which shall consist of a Senate and \nHouse of Representatives. \nSECTION. 2. 1 The House of Representatives \nshall be composed of Members chosen every sec-\nond Year by the People of the several States, \nand the Electors in each State shall have the \nQualifications requisite for Electors of the most \nnumerous Branch of the State Legislature.",
+      "The Seats of the Senators of the first Class shall \nbe vacated at the Expiration of the second Year, \nof the second Class at the Expiration of the \nfourth Year, and of the third Class at the Expi-\nration of the sixth Year, so that one third may \nbe chosen every second Year; and if Vacancies \nhappen by Resignation, or otherwise, during the \nRecess of the Legislature of any State, the Exec-\nutive thereof may make temporary Appoint-\nments until the next Meeting of the Legislature, \nwhich shall then fill such Vacancies.4 \n3 No Person shall be a Senator who shall not \nhave attained to the Age of thirty Years, and \nbeen nine Years a Citizen of the United States, \nand who shall not, when elected, be an Inhab-\nitant of that State for which he shall be chosen. \n4 The Vice President of the United States shall \nbe President of the Senate, but shall have no \nVote, unless they be equally divided."
+    ],
+    "answer": "According to the text, members of the House of Representatives are chosen every second year.",
+    "refused": false,
+    "seconds": 16.4,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q02",
+    "category": "factual",
+    "question": "Who has the sole power of impeachment?",
+    "reference": "The House of Representatives has the sole power of impeachment.",
+    "sources": [
+      "Thereafter, when the President transmits to \nthe President pro tempore of the Senate and the \nSpeaker of the House of Representatives his \nwritten declaration that no inability exists, he \nshall resume the powers and duties of his office \nunless the Vice President and a majority of ei-\nther the principal officers of the executive de-\npartment17 or of such other body as Congress \nmay by law provide, transmit within four days \nto the President pro tempore of the Senate and \nthe Speaker of the House of Representatives \ntheir written declaration that the President is \nunable to discharge the powers and duties of his \noffice. Thereupon Congress shall decide the \nissue, assembling within forty-eight hours for \nthat purpose if not in session.",
+      "4 The Vice President of the United States shall \nbe President of the Senate, but shall have no \nVote, unless they be equally divided. \n5 The Senate shall chuse their other Officers, \nand also a President pro tempore, in the Ab-\nsence of the Vice President, or when he shall ex-\nercise the Office of President of the United \nStates. \n6 The Senate shall have the sole Power to try \nall Impeachments. When sitting for that Pur-\npose, they shall be on Oath or Affirmation. \nWhen the President of the United States is \ntried, the Chief Justice shall preside: And no \nPerson shall be convicted without the Concur-\nrence of two thirds of the Members present. \n7 Judgment in Cases of Impeachment shall not \nextend further than to removal from Office, and \ndisqualification to hold and enjoy any Office of \nhonor, Trust or Profit under the United States: \nbut the Party convicted shall nevertheless be \nliable and subject to Indictment, Trial, Judg-\nment and Punishment, according to Law. \nSECTION.",
+      "The Number of Representatives \nshall not exceed one for every thirty Thousand, \nbut each State shall have at Least one Rep-\nresentative; and until such enumeration shall be \nmade, the State of New Hampshire shall be enti-\ntled to chuse three, Massachusetts eight, Rhode- \nIsland and Providence Plantations one, Con-\nnecticut five, New-York six, New Jersey four, \nPennsylvania eight, Delaware one, Maryland \nsix, Virginia ten, North Carolina five, South \nCarolina five, and Georgia three. \n4 When vacancies happen in the Representation \nfrom any State, the Executive Authority thereof \nshall issue Writs of Election to fill such Vacan-\ncies. \n5 The House of Representatives shall chuse \ntheir Speaker and other Officers; and shall have \nthe sole Power of Impeachment. \nSECTION. 3. 1 The Senate of the United States \nshall be composed of two Senators from each \nState, chosen by the Legislature thereof,3 for six \nYears; and each Senator shall have one Vote."
+    ],
+    "answer": "The House of Representatives has the sole Power of Impeachment.",
+    "refused": false,
+    "seconds": 8.6,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q03",
+    "category": "factual",
+    "question": "Who has the power to try impeachments?",
+    "reference": "The Senate has the sole power to try all impeachments.",
+    "sources": [
+      "4 The Vice President of the United States shall \nbe President of the Senate, but shall have no \nVote, unless they be equally divided. \n5 The Senate shall chuse their other Officers, \nand also a President pro tempore, in the Ab-\nsence of the Vice President, or when he shall ex-\nercise the Office of President of the United \nStates. \n6 The Senate shall have the sole Power to try \nall Impeachments. When sitting for that Pur-\npose, they shall be on Oath or Affirmation. \nWhen the President of the United States is \ntried, the Chief Justice shall preside: And no \nPerson shall be convicted without the Concur-\nrence of two thirds of the Members present. \n7 Judgment in Cases of Impeachment shall not \nextend further than to removal from Office, and \ndisqualification to hold and enjoy any Office of \nhonor, Trust or Profit under the United States: \nbut the Party convicted shall nevertheless be \nliable and subject to Indictment, Trial, Judg-\nment and Punishment, according to Law. \nSECTION.",
+      "The Number of Representatives \nshall not exceed one for every thirty Thousand, \nbut each State shall have at Least one Rep-\nresentative; and until such enumeration shall be \nmade, the State of New Hampshire shall be enti-\ntled to chuse three, Massachusetts eight, Rhode- \nIsland and Providence Plantations one, Con-\nnecticut five, New-York six, New Jersey four, \nPennsylvania eight, Delaware one, Maryland \nsix, Virginia ten, North Carolina five, South \nCarolina five, and Georgia three. \n4 When vacancies happen in the Representation \nfrom any State, the Executive Authority thereof \nshall issue Writs of Election to fill such Vacan-\ncies. \n5 The House of Representatives shall chuse \ntheir Speaker and other Officers; and shall have \nthe sole Power of Impeachment. \nSECTION. 3. 1 The Senate of the United States \nshall be composed of two Senators from each \nState, chosen by the Legislature thereof,3 for six \nYears; and each Senator shall have one Vote.",
+      "3 Every Order, Resolution, or Vote to which \nthe Concurrence of the Senate and House of Rep-\nresentatives may be necessary (except on a ques-\ntion of Adjournment) shall be presented to the \nPresident of the United States; and before the \nSame shall take Effect, shall be approved by \nhim, or being disapproved by him, shall be re-\npassed by two thirds of the Senate and House of \nRepresentatives, according to the Rules and \nLimitations prescribed in the Case of a Bill. \nSECTION. 8. 1 The Congress shall have Power To \nlay and collect Taxes, Duties, Imposts and Ex-"
+    ],
+    "answer": "The Senate has the sole Power to try all Impeachments.",
+    "refused": false,
+    "seconds": 8.3,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q04",
+    "category": "factual",
+    "question": "How long is a senator's term?",
+    "reference": "A senator serves a term of six years.",
+    "sources": [
+      "The Number of Representatives \nshall not exceed one for every thirty Thousand, \nbut each State shall have at Least one Rep-\nresentative; and until such enumeration shall be \nmade, the State of New Hampshire shall be enti-\ntled to chuse three, Massachusetts eight, Rhode- \nIsland and Providence Plantations one, Con-\nnecticut five, New-York six, New Jersey four, \nPennsylvania eight, Delaware one, Maryland \nsix, Virginia ten, North Carolina five, South \nCarolina five, and Georgia three. \n4 When vacancies happen in the Representation \nfrom any State, the Executive Authority thereof \nshall issue Writs of Election to fill such Vacan-\ncies. \n5 The House of Representatives shall chuse \ntheir Speaker and other Officers; and shall have \nthe sole Power of Impeachment. \nSECTION. 3. 1 The Senate of the United States \nshall be composed of two Senators from each \nState, chosen by the Legislature thereof,3 for six \nYears; and each Senator shall have one Vote.",
+      "1970 (after having rejected it on July 1, \n1920); North Carolina, May 6, 1971; Mississippi, March \n22, 1984 (after having rejected it on March 29, 1920). \nARTICLE [XX.] \nSECTION 1. The terms of the President and Vice \nPresident shall end at noon on the 20th day of \nJanuary, and the terms of Senators and Rep-\nresentatives at noon on the 3d day of January, \nof the years in which such terms would have \nended if this article had not been ratified; and \nthe terms of their successors shall then begin. \nSEC. 2. The Congress shall assemble at least \nonce in every year, and such meeting shall begin \nat noon on the 3d day of January, unless they \nshall by law appoint a different day. \nSEC. 3. If, at the time fixed for the beginning \nof the term of the President, the President elect \nshall have died, the Vice President elect shall \nbecome President.",
+      "II. \nSECTION. 1. 1 The executive Power shall be \nvested in a President of the United States of \nAmerica. He shall hold his Office during the \nTerm of four Years, and, together with the Vice \nPresident, chosen for the same Term, be elected, \nas follows \n2 Each State shall appoint, in such Manner as \nthe Legislature thereof may direct, a Number of \nElectors, equal to the whole Number of Senators \nand Representatives to which the State may be \nentitled in the Congress: but no Senator or Rep-\nresentative, or Person holding an Office of Trust \nor Profit under the United States, shall be ap-\npointed an Elector. \n3 The Electors shall meet in their respective \nStates, and vote by Ballot for two Persons, of \nwhom one at least shall not be an Inhabitant of \nthe same State with themselves. And they shall"
+    ],
+    "answer": "According to the text, a senator's term is 6 years.",
+    "refused": false,
+    "seconds": 7.0,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q05",
+    "category": "factual",
+    "question": "How long is a president's term?",
+    "reference": "The President holds office for a term of four years.",
+    "sources": [
+      "1970 (after having rejected it on July 1, \n1920); North Carolina, May 6, 1971; Mississippi, March \n22, 1984 (after having rejected it on March 29, 1920). \nARTICLE [XX.] \nSECTION 1. The terms of the President and Vice \nPresident shall end at noon on the 20th day of \nJanuary, and the terms of Senators and Rep-\nresentatives at noon on the 3d day of January, \nof the years in which such terms would have \nended if this article had not been ratified; and \nthe terms of their successors shall then begin. \nSEC. 2. The Congress shall assemble at least \nonce in every year, and such meeting shall begin \nat noon on the 3d day of January, unless they \nshall by law appoint a different day. \nSEC. 3. If, at the time fixed for the beginning \nof the term of the President, the President elect \nshall have died, the Vice President elect shall \nbecome President.",
+      "Thereupon Congress shall decide the \nissue, assembling within forty-eight hours for \nthat purpose if not in session. If the Congress, \nwithin twenty-one days after receipt of the lat-\nter written declaration, or, if Congress is not in \nsession, within twenty-one days after Congress \nis required to assemble, determines by two- \nthirds vote of both Houses that the President is \nunable to discharge the powers and duties of his \noffice, the Vice President shall continue to dis-\ncharge the same as Acting President; otherwise, \nthe President shall resume the powers and du-\nties of his office. \nPROPOSAL AND RATIFICATION \nThis amendment was proposed by the Eighty-ninth \nCongress by Senate Joint Resolution No. 1, which was",
+      "II. \nSECTION. 1. 1 The executive Power shall be \nvested in a President of the United States of \nAmerica. He shall hold his Office during the \nTerm of four Years, and, together with the Vice \nPresident, chosen for the same Term, be elected, \nas follows \n2 Each State shall appoint, in such Manner as \nthe Legislature thereof may direct, a Number of \nElectors, equal to the whole Number of Senators \nand Representatives to which the State may be \nentitled in the Congress: but no Senator or Rep-\nresentative, or Person holding an Office of Trust \nor Profit under the United States, shall be ap-\npointed an Elector. \n3 The Electors shall meet in their respective \nStates, and vote by Ballot for two Persons, of \nwhom one at least shall not be an Inhabitant of \nthe same State with themselves. And they shall"
+    ],
+    "answer": "Four years.",
+    "refused": false,
+    "seconds": 6.9,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q06",
+    "category": "factual",
+    "question": "What role does the Vice President have in the Senate?",
+    "reference": "The Vice President is President of the Senate but has no vote unless the Senate is equally divided.",
+    "sources": [
+      "4 The Vice President of the United States shall \nbe President of the Senate, but shall have no \nVote, unless they be equally divided. \n5 The Senate shall chuse their other Officers, \nand also a President pro tempore, in the Ab-\nsence of the Vice President, or when he shall ex-\nercise the Office of President of the United \nStates. \n6 The Senate shall have the sole Power to try \nall Impeachments. When sitting for that Pur-\npose, they shall be on Oath or Affirmation. \nWhen the President of the United States is \ntried, the Chief Justice shall preside: And no \nPerson shall be convicted without the Concur-\nrence of two thirds of the Members present. \n7 Judgment in Cases of Impeachment shall not \nextend further than to removal from Office, and \ndisqualification to hold and enjoy any Office of \nhonor, Trust or Profit under the United States: \nbut the Party convicted shall nevertheless be \nliable and subject to Indictment, Trial, Judg-\nment and Punishment, according to Law. \nSECTION.",
+      "SEC. 4. Whenever the Vice President and a ma-\njority of either the principal officers of the exec-\nutive departments or of such other body as Con-\ngress may by law provide, transmit to the Presi-\ndent pro tempore of the Senate and the Speaker \nof the House of Representatives their written \ndeclaration that the President is unable to dis-\ncharge the powers and duties of his office, the \nVice President shall immediately assume the \npowers and duties of the office as Acting Presi-\ndent.",
+      "2 He shall have Power, by and with the Advice \nand Consent of the Senate, to make Treaties, \nprovided two thirds of the Senators present con-\ncur; and he shall nominate, and by and with the \nAdvice and Consent of the Senate, shall appoint \nAmbassadors, other public Ministers and Con-\nsuls, Judges of the supreme Court, and all other \nOfficers of the United States, whose Appoint-\nments are not herein otherwise provided for, and \nwhich shall be established by Law: but the Con-\ngress may by Law vest the Appointment of such \ninferior Officers, as they think proper, in the \nPresident alone, in the Courts of Law, or in the \nHeads of Departments. \n3 The President shall have Power to fill up all \nVacancies that may happen during the Recess of \nthe Senate, by granting Commissions which \nshall expire at the End of their next Session. \nSECTION. 3."
+    ],
+    "answer": "The Vice President of the United States shall be President of the Senate, but shall have no Vote, unless they be equally divided.",
+    "refused": false,
+    "seconds": 7.9,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q07",
+    "category": "factual",
+    "question": "Who is the commander in chief of the Army and Navy?",
+    "reference": "The President is Commander in Chief of the Army and Navy of the United States.",
+    "sources": [
+      "8 Before he enter on the Execution of his Of-\nfice, he shall take the following Oath or Affir-\nmation:—‘‘I do solemnly swear (or affirm) that I \nwill faithfully execute the Office of President of \nthe United States, and will to the best of my \nAbility, preserve, protect and defend the Con-\nstitution of the United States.’’ \nSECTION. 2. 1 The President shall be Com-\nmander in Chief of the Army and Navy of the \nUnited States, and of the Militia of the several \nStates, when called into the actual Service of \nthe United States; he may require the Opinion, \nin writing, of the principal Officer in each of the \nexecutive Departments, upon any Subject relat-\ning to the Duties of their respective Offices, and \nhe shall have Power to grant Reprieves and Par-\ndons for Offences against the United States, ex-\ncept in Cases of Impeachment.",
+      "CLYMER \nTHOS. FITZSIMONS \nJARED INGERSOLL \nJAMES WILSON. \nGOUV MORRIS \nDelaware \nGEO: READ \nGUNNING BEDFORD jun \nJOHN DICKINSON \nRICHARD BASSETT \nJACO: BROOM \nMaryland \nJAMES MCHENRY \nDAN OF ST THOS. JENIFER \nDANL CARROLL. \nVirginia \nJOHN BLAIR— \nJAMES MADISON Jr. \nNorth Carolina \nWM BLOUNT \nRICHD. DOBBS SPAIGHT. \nHU WILLIAMSON \nSouth Carolina \nJ. RUTLEDGE \nCHARLES COTESWORTH PINCKNEY \nCHARLES PINCKNEY \nPIERCE BUTLER.",
+      "suppress Insur-\nrections and repel Invasions; \n16 To provide for organizing, arming, and dis-\nciplining, the Militia, and for governing such \nPart of them as may be employed in the Service \nof the United States, reserving to the States re-\nspectively, the Appointment of the Officers, and \nthe Authority of training the Militia according \nto the discipline prescribed by Congress; \n17 To exercise exclusive Legislation in all Cases \nwhatsoever, over such District (not exceeding \nten Miles square) as may, by Cession of particu-\nlar States, and the Acceptance of Congress, be-\ncome the Seat of the Government of the United \nStates, and to exercise like Authority over all \nPlaces purchased by the Consent of the Legisla-\nture of the State in which the Same shall be, for \nthe Erection of Forts, Magazines, Arsenals, \ndock-Yards, and other needful Buildings;—And \n18 To make all Laws which shall be necessary \nand proper for carrying into Execution the fore-\ngoing Powers,"
+    ],
+    "answer": "The President shall be Commander in Chief of the Army and Navy of the United States.",
+    "refused": false,
+    "seconds": 9.1,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q08",
+    "category": "factual",
+    "question": "Who presides when the President is tried for impeachment?",
+    "reference": "The Chief Justice presides when the President is tried.",
+    "sources": [
+      "4 The Vice President of the United States shall \nbe President of the Senate, but shall have no \nVote, unless they be equally divided. \n5 The Senate shall chuse their other Officers, \nand also a President pro tempore, in the Ab-\nsence of the Vice President, or when he shall ex-\nercise the Office of President of the United \nStates. \n6 The Senate shall have the sole Power to try \nall Impeachments. When sitting for that Pur-\npose, they shall be on Oath or Affirmation. \nWhen the President of the United States is \ntried, the Chief Justice shall preside: And no \nPerson shall be convicted without the Concur-\nrence of two thirds of the Members present. \n7 Judgment in Cases of Impeachment shall not \nextend further than to removal from Office, and \ndisqualification to hold and enjoy any Office of \nhonor, Trust or Profit under the United States: \nbut the Party convicted shall nevertheless be \nliable and subject to Indictment, Trial, Judg-\nment and Punishment, according to Law. \nSECTION.",
+      "SECTION. 3. He shall from time to time give to \nthe Congress Information of the State of the \nUnion, and recommend to their Consideration \nsuch Measures as he shall judge necessary and \nexpedient; he may, on extraordinary Occasions, \nconvene both Houses, or either of them, and in \nCase of Disagreement between them, with Re-\nspect to the Time of Adjournment, he may ad-\njourn them to such Time as he shall think prop-\ner; he shall receive Ambassadors and other pub-\nlic Ministers; he shall take Care that the Laws \nbe faithfully executed, and shall Commission all \nthe Officers of the United States. \nSECTION. 4. The President, Vice President and \nall civil Officers of the United States, shall be \nremoved from Office on Impeachment for, and \nConviction of, Treason, Bribery, or other high \nCrimes and Misdemeanors. \nARTICLE. III. \nSECTION. 1.",
+      "If a President shall not have \nbeen chosen before the time fixed for the begin-\nning of his term, or if the President elect shall \nhave failed to qualify, then the Vice President \nelect shall act as President until a President \nshall have qualified; and the Congress may by \nlaw provide for the case wherein neither a Presi-\ndent elect nor a Vice President elect shall have \nqualified, declaring who shall then act as Presi-\ndent, or the manner in which one who is to act \nshall be selected, and such person shall act ac-\ncordingly until a President or Vice President \nshall have qualified. \nSEC. 4. The Congress may by law provide for \nthe case of the death of any of the persons from \nwhom the House of Representatives may choose \na President whenever the right of choice shall \nhave devolved upon them, and for the case of the \ndeath of any of the persons from whom the Sen-\nate may choose a Vice President whenever the \nright of choice shall have devolved upon them. \nSEC. 5."
+    ],
+    "answer": "The Chief Justice shall preside when the President of the United States is tried for impeachment. (Source: SECTION. 6)",
+    "refused": false,
+    "seconds": 9.4,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q09",
+    "category": "factual",
+    "question": "How many senators are needed to convict someone in an impeachment trial?",
+    "reference": "Conviction requires the concurrence of two thirds of the members present.",
+    "sources": [
+      "The Number of Representatives \nshall not exceed one for every thirty Thousand, \nbut each State shall have at Least one Rep-\nresentative; and until such enumeration shall be \nmade, the State of New Hampshire shall be enti-\ntled to chuse three, Massachusetts eight, Rhode- \nIsland and Providence Plantations one, Con-\nnecticut five, New-York six, New Jersey four, \nPennsylvania eight, Delaware one, Maryland \nsix, Virginia ten, North Carolina five, South \nCarolina five, and Georgia three. \n4 When vacancies happen in the Representation \nfrom any State, the Executive Authority thereof \nshall issue Writs of Election to fill such Vacan-\ncies. \n5 The House of Representatives shall chuse \ntheir Speaker and other Officers; and shall have \nthe sole Power of Impeachment. \nSECTION. 3. 1 The Senate of the United States \nshall be composed of two Senators from each \nState, chosen by the Legislature thereof,3 for six \nYears; and each Senator shall have one Vote.",
+      "4 The Vice President of the United States shall \nbe President of the Senate, but shall have no \nVote, unless they be equally divided. \n5 The Senate shall chuse their other Officers, \nand also a President pro tempore, in the Ab-\nsence of the Vice President, or when he shall ex-\nercise the Office of President of the United \nStates. \n6 The Senate shall have the sole Power to try \nall Impeachments. When sitting for that Pur-\npose, they shall be on Oath or Affirmation. \nWhen the President of the United States is \ntried, the Chief Justice shall preside: And no \nPerson shall be convicted without the Concur-\nrence of two thirds of the Members present. \n7 Judgment in Cases of Impeachment shall not \nextend further than to removal from Office, and \ndisqualification to hold and enjoy any Office of \nhonor, Trust or Profit under the United States: \nbut the Party convicted shall nevertheless be \nliable and subject to Indictment, Trial, Judg-\nment and Punishment, according to Law. \nSECTION.",
+      "New Mexico, February 3, 1913. \nRatification was completed on February 3, 1913. \nThe amendment was subsequently ratified by Massa-\nchusetts, March 4, 1913; New Hampshire, March 7, 1913 \n(after having rejected it on March 2, 1911). \nThe amendment was rejected (and not subsequently \nratified) by Connecticut, Rhode Island, and Utah. \n[ARTICLE XVII.] \nThe Senate of the United States shall be com-\nposed of two Senators from each State, elected \nby the people thereof, for six years; and each \nSenator shall have one vote. The electors in \neach State shall have the qualifications req-\nuisite for electors of the most numerous branch \nof the State legislatures."
+    ],
+    "answer": "According to the context, two-thirds of the Members present are needed to convict someone in an impeachment trial.",
+    "refused": false,
+    "seconds": 7.9,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q10",
+    "category": "factual",
+    "question": "How many senators does each state have?",
+    "reference": "Each state has two senators.",
+    "sources": [
+      "The Number of Representatives \nshall not exceed one for every thirty Thousand, \nbut each State shall have at Least one Rep-\nresentative; and until such enumeration shall be \nmade, the State of New Hampshire shall be enti-\ntled to chuse three, Massachusetts eight, Rhode- \nIsland and Providence Plantations one, Con-\nnecticut five, New-York six, New Jersey four, \nPennsylvania eight, Delaware one, Maryland \nsix, Virginia ten, North Carolina five, South \nCarolina five, and Georgia three. \n4 When vacancies happen in the Representation \nfrom any State, the Executive Authority thereof \nshall issue Writs of Election to fill such Vacan-\ncies. \n5 The House of Representatives shall chuse \ntheir Speaker and other Officers; and shall have \nthe sole Power of Impeachment. \nSECTION. 3. 1 The Senate of the United States \nshall be composed of two Senators from each \nState, chosen by the Legislature thereof,3 for six \nYears; and each Senator shall have one Vote.",
+      "New Mexico, February 3, 1913. \nRatification was completed on February 3, 1913. \nThe amendment was subsequently ratified by Massa-\nchusetts, March 4, 1913; New Hampshire, March 7, 1913 \n(after having rejected it on March 2, 1911). \nThe amendment was rejected (and not subsequently \nratified) by Connecticut, Rhode Island, and Utah. \n[ARTICLE XVII.] \nThe Senate of the United States shall be com-\nposed of two Senators from each State, elected \nby the people thereof, for six years; and each \nSenator shall have one vote. The electors in \neach State shall have the qualifications req-\nuisite for electors of the most numerous branch \nof the State legislatures.",
+      "The \nproposed amendment, which has been ratified by \n28 States, to date, is as follows: \nJOINT RESOLUTION PROPOSING AN AMENDMENT TO THE  \nCONSTITUTION OF THE UNITED STATES \nResolved by the Senate and House of Representatives of \nthe United States of America in Congress assembled (two- \nthirds of each House concurring therein), That the follow-\ning article is proposed as an amendment to the Con-\nstitution of the United States, which, when ratified by \nthe legislatures of three-fourths of the several States, \nshall be valid to all intents and purposes as a part of \nthe Constitution: \n‘‘ARTICLE—. \n‘‘SECTION 1. The Congress shall have power to limit, \nregulate, and prohibit the labor of persons under eight-\neen years of age. \n‘‘SECTION 2. The power of the several States is unim-\npaired by this article except that the operation of State \nlaws shall be suspended to the extent necessary to give \neffect to legislation enacted by the Congress.’’"
+    ],
+    "answer": "According to the context, each state has 2 Senators. This is stated in two places:\n\n* \"The Senate of the United States shall be composed of two Senators from each State, chosen by the Legislature thereof,3 for six Years; and each Senator shall have one Vote.\" (page_label: ix)\n* \"The Senate of the United States shall be composed of two Senators from each State, elected by the people thereof, for six years; and each Senator shall have one vote.\" (page_label: xiv)",
+    "refused": false,
+    "seconds": 18.6,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q11",
+    "category": "factual",
+    "question": "What counts as treason against the United States?",
+    "reference": "Treason consists only in levying war against the United States, or adhering to their enemies, giving them aid and comfort.",
+    "sources": [
+      "SECTION. 3. 1 Treason against the United \nStates, shall consist only in levying War against \nthem, or in adhering to their Enemies, giving \nthem Aid and Comfort. No Person shall be con-\nvicted of Treason unless on the Testimony of \ntwo Witnesses to the same overt Act, or on Con-\nfession in open Court. \n2 The Congress shall have Power to declare the \nPunishment of Treason, but no Attainder of \nTreason shall work Corruption of Blood, or For-\nfeiture except during the Life of the Person \nattainted. \nARTICLE. IV. \nSECTION. 1. Full Faith and Credit shall be \ngiven in each State to the public Acts, Records, \nand judicial Proceedings of every other State. \nAnd the Congress may by general Laws prescribe \nthe Manner in which such Acts, Records and \nProceedings shall be proved, and the Effect \nthereof. \nSECTION. 2.",
+      "ARTICLE. VI. \n1 All Debts contracted and Engagements en-\ntered into, before the Adoption of this Constitu-\ntion, shall be as valid against the United States \nunder this Constitution, as under the Confed-\neration. \n2 This Constitution, and the Laws of the \nUnited States which shall be made in Pursuance \nthereof; and all Treaties made, or which shall be \nmade, under the Authority of the United States, \nshall be the supreme Law of the Land; and the \nJudges in every State shall be bound thereby, \nany Thing in the Constitution or Laws of any \nState to the Contrary notwithstanding. \n3 The Senators and Representatives before \nmentioned, and the Members of the several \nState Legislatures, and all executive and judi-\ncial Officers, both of the United States and of \nthe several States, shall be bound by Oath or Af-\nfirmation, to support this Constitution; but no \nreligious Test shall ever be required as a Quali-\nfication to any Office or public Trust under the \nUnited States. \nARTICLE. VII.",
+      "SECTION. 3. He shall from time to time give to \nthe Congress Information of the State of the \nUnion, and recommend to their Consideration \nsuch Measures as he shall judge necessary and \nexpedient; he may, on extraordinary Occasions, \nconvene both Houses, or either of them, and in \nCase of Disagreement between them, with Re-\nspect to the Time of Adjournment, he may ad-\njourn them to such Time as he shall think prop-\ner; he shall receive Ambassadors and other pub-\nlic Ministers; he shall take Care that the Laws \nbe faithfully executed, and shall Commission all \nthe Officers of the United States. \nSECTION. 4. The President, Vice President and \nall civil Officers of the United States, shall be \nremoved from Office on Impeachment for, and \nConviction of, Treason, Bribery, or other high \nCrimes and Misdemeanors. \nARTICLE. III. \nSECTION. 1."
+    ],
+    "answer": "According to the provided text, treason against the United States \"shall consist only in levying War against them, or in adhering to their Enemies, giving them Aid and Comfort.\"",
+    "refused": false,
+    "seconds": 12.5,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q12",
+    "category": "factual",
+    "question": "How can Congress override a presidential veto?",
+    "reference": "A vetoed bill becomes law if two thirds of each House vote to pass it again.",
+    "sources": [
+      "3 Every Order, Resolution, or Vote to which \nthe Concurrence of the Senate and House of Rep-\nresentatives may be necessary (except on a ques-\ntion of Adjournment) shall be presented to the \nPresident of the United States; and before the \nSame shall take Effect, shall be approved by \nhim, or being disapproved by him, shall be re-\npassed by two thirds of the Senate and House of \nRepresentatives, according to the Rules and \nLimitations prescribed in the Case of a Bill. \nSECTION. 8. 1 The Congress shall have Power To \nlay and collect Taxes, Duties, Imposts and Ex-",
+      "Thereupon Congress shall decide the \nissue, assembling within forty-eight hours for \nthat purpose if not in session. If the Congress, \nwithin twenty-one days after receipt of the lat-\nter written declaration, or, if Congress is not in \nsession, within twenty-one days after Congress \nis required to assemble, determines by two- \nthirds vote of both Houses that the President is \nunable to discharge the powers and duties of his \noffice, the Vice President shall continue to dis-\ncharge the same as Acting President; otherwise, \nthe President shall resume the powers and du-\nties of his office. \nPROPOSAL AND RATIFICATION \nThis amendment was proposed by the Eighty-ninth \nCongress by Senate Joint Resolution No. 1, which was",
+      "SECTION 3. No person shall be a Senator or \nRepresentative in Congress, or elector of Presi-\ndent and Vice President, or hold any office, civil \nor military, under the United States, or under \nany State, who, having previously taken an \noath, as a member of Congress, or as an officer \nof the United States, or as a member of any \nState legislature, or as an executive or judicial \nofficer of any State, to support the Constitution \nof the United States, shall have engaged in in-\nsurrection or rebellion against the same, or \ngiven aid or comfort to the enemies thereof. But \nCongress may by a vote of two-thirds of each \nHouse, remove such disability. \nSECTION 4. The validity of the public debt of \nthe United States, authorized by law, including \ndebts incurred for payment of pensions and \nbounties for services in suppressing insurrection \nor rebellion, shall not be questioned."
+    ],
+    "answer": "According to the context, Congress can override a presidential veto by a two-thirds vote of both Houses. This is mentioned in SECTION 8. 1 of the Constitution, which states that \"before the Same shall take Effect, shall be approved by him, or being disapproved by him, shall be re-passed by two thirds of the Senate and House of Representatives...\"",
+    "refused": false,
+    "seconds": 15.3,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q13",
+    "category": "identifier",
+    "question": "What does Article I establish?",
+    "reference": "Article I vests all legislative powers in a Congress consisting of a Senate and a House of Representatives.",
+    "sources": [
+      "SECTION. 2. 1 The judicial Power shall extend to \nall Cases, in Law and Equity, arising under this \nConstitution, the Laws of the United States, and \nTreaties made, or which shall be made, under \ntheir Authority;—to all Cases affecting Ambas-\nsadors, other public Ministers and Consuls;—to \nall Cases of admiralty and maritime Jurisdic-\ntion;—to Controversies to which the United \nStates shall be a Party;—to Controversies be-\ntween two or more States;—between a State and \nCitizens of another State; 10—between Citizens of \ndifferent States,—between Citizens of the same \nState claiming Lands under Grants of different",
+      "3 This clause has been affected by clause 1 of amendment XVII. \nCONSTITUTION OF THE UNITED STATES OF AMERICA—1787 1 \nWE THE PEOPLE of the United States, in Order to \nform a more perfect Union, establish Justice, \ninsure domestic Tranquility, provide for the \ncommon defence, promote the general Welfare, \nand secure the Blessings of Liberty to our-\nselves and our Posterity, do ordain and estab-\nlish this Constitution for the United States of \nAmerica. \nARTICLE. I. \nSECTION 1. All legislative Powers herein grant-\ned shall be vested in a Congress of the United \nStates, which shall consist of a Senate and \nHouse of Representatives. \nSECTION. 2. 1 The House of Representatives \nshall be composed of Members chosen every sec-\nond Year by the People of the several States, \nand the Electors in each State shall have the \nQualifications requisite for Electors of the most \nnumerous Branch of the State Legislature.",
+      "ARTICLE. III. \nSECTION. 1. The judicial Power of the United \nStates, shall be vested in one supreme Court, \nand in such inferior Courts as the Congress may \nfrom time to time ordain and establish. The \nJudges, both of the supreme and inferior Courts, \nshall hold their Offices during good Behaviour, \nand shall, at stated Times, receive for their \nServices, a Compensation, which shall not be di-\nminished during their Continuance in Office. \nSECTION. 2."
+    ],
+    "answer": "According to the provided context, Article I establishes the legislative powers of the United States, specifically vesting all legislative powers in a Congress of the United States, which shall consist of a Senate and House of Representatives.",
+    "refused": false,
+    "seconds": 11.2,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "NO",
+    "faithful": false
+  },
+  {
+    "id": "q14",
+    "category": "identifier",
+    "question": "What does the 21st Amendment do?",
+    "reference": "The 21st Amendment repeals the 18th Amendment (Prohibition).",
+    "sources": [
+      "Resolved by the Senate and House of Representatives of \nthe United States of America in Congress assembled , That \nthe following article be proposed to the Legislatures of \nthe several States as an amendment to the Constitu-\ntion of the United States, which, when ratified by \nthree-fourths of said Legislatures, shall be valid, to all \nintents and purposes, as part of the said Constitution, \nviz: \n‘‘ARTICLE THIRTEEN \n‘‘No amendment shall be made to the Constitution \nwhich will authorize or give to Congress the power to \nabolish or interfere, within any State, with the domes-\ntic institutions thereof, including that of persons held \nto labor or service by the laws of said State.’’ \nllll \nA child labor amendment was proposed by the \n1st session of the Sixty-eighth Congress on June \n2, 1926, when it passed the Senate, having pre-\nviously passed the House on April 26, 1926.",
+      "SEC. 5. Sections 1 and 2 shall take effect on the \n15th day of October following the ratification of \nthis article. \nSEC. 6. This article shall be inoperative unless \nit shall have been ratified as an amendment to \nthe Constitution by the legislatures of three- \nfourths of the several States within seven years \nfrom the date of its submission. \nPROPOSAL AND RATIFICATION \nThe twentieth amendment to the Constitution was \nproposed to the legislatures of the several states by the \nSeventy-Second Congress, on the 2d day of March, 1932, \nand was declared, in a proclamation by the Secretary of \nState, dated on the 6th day of February, 1933, to have \nbeen ratified by the legislatures of 36 of the 48 States. \nThe dates of ratification were: Virginia, March 4, 1932; \nNew York, March 11, 1932; Mississippi, March 16, 1932; \nArkansas, March 17, 1932; Kentucky,",
+      "Ratification was completed on January 23, 1933. \nThe amendment was subsequently ratified by Massa-\nchusetts on January 24, 1933; Wisconsin, January 24, \n1933; Colorado, January 24, 1933; Nevada, January 26, \n1933; Connecticut, January 27, 1933; New Hampshire, \nJanuary 31, 1933; Vermont, February 2, 1933; Maryland, \nMarch 24, 1933; Florida, April 26, 1933. \nARTICLE [XXI.] \nSECTION 1. The eighteenth article of amend-\nment to the Constitution of the United States is \nhereby repealed. \nSECTION 2. The transportation or importation \ninto any State, Territory, or possession of the \nUnited States for delivery or use therein of in-\ntoxicating liquors, in violation of the laws \nthereof, is hereby prohibited. \nSECTION 3."
+    ],
+    "answer": "The 21st Amendment, as described in the text, does two main things:\n\n1. Repeals the 18th Amendment to the Constitution.\n2. Prohibits the transportation or importation of intoxicating liquors into any State, Territory, or possession of the United States for delivery or use therein, in violation of the laws thereof.",
+    "refused": false,
+    "seconds": 17.2,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q15",
+    "category": "identifier",
+    "question": "What right does the 19th Amendment protect?",
+    "reference": "The 19th Amendment protects the right to vote from being denied on account of sex.",
+    "sources": [
+      "Doc. \n67–2208, 32 F.R. 3287. \nARTICLE [XXVI.] \nSECTION 1. The right of citizens of the United \nStates, who are eighteen years of age or older, \nto vote shall not be denied or abridged by the \nUnited States or by any State on account of age. \nSEC. 2. The Congress shall have power to en-\nforce this article by appropriate legislation. \nPROPOSAL AND RATIFICATION \nThis amendment was proposed by the Ninety-second \nCongress by Senate Joint Resolution No. 7, which was \napproved by the Senate on Mar. 10, 1971, and by the \nHouse of Representatives on Mar. 23, 1971. It was de-\nclared by the Administrator of General Services on \nJuly 5, 1971, to have been ratified by the legislatures of \n39 of the 50 States. \nThis amendment was ratified by the following States: \nConnecticut, March 23, 1971; Delaware, March 23, 1971; \nMinnesota,",
+      "SECTION. 2. 1 The judicial Power shall extend to \nall Cases, in Law and Equity, arising under this \nConstitution, the Laws of the United States, and \nTreaties made, or which shall be made, under \ntheir Authority;—to all Cases affecting Ambas-\nsadors, other public Ministers and Consuls;—to \nall Cases of admiralty and maritime Jurisdic-\ntion;—to Controversies to which the United \nStates shall be a Party;—to Controversies be-\ntween two or more States;—between a State and \nCitizens of another State; 10—between Citizens of \ndifferent States,—between Citizens of the same \nState claiming Lands under Grants of different",
+      "The amendment was rejected (and not subsequently \nratified) by Connecticut and Rhode Island. \nARTICLE [XIX]. \nThe right of citizens of the United States to \nvote shall not be denied or abridged by the \nUnited States or by any State on account of sex. \nCongress shall have power to enforce this arti-\ncle by appropriate legislation. \nPROPOSAL AND RATIFICATION \nThe nineteenth amendment to the Constitution of \nthe United States was proposed to the legislatures of \nthe several States by the Sixty-sixth Congress, on the \n4th of June, 1919, and was declared, in a proclamation \nof the Secretary of State, dated the 26th of August, \n1920, to have been ratified by the legislatures of 36 of \nthe 48 States. The dates of ratification were: Illinois, \nJune 10, 1919 (and that State readopted its resolution of \nratification June 17, 1919); Michigan, June 10, 1919; Wis-\nconsin, June 10, 1919; Kansas, June 16,"
+    ],
+    "answer": "The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of sex.",
+    "refused": false,
+    "seconds": 10.8,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "NO",
+    "faithful": false
+  },
+  {
+    "id": "q16",
+    "category": "identifier",
+    "question": "What does the 13th Amendment abolish?",
+    "reference": "The 13th Amendment abolishes slavery and involuntary servitude, except as punishment for a crime.",
+    "sources": [
+      "ARTICLE XIII. \nSECTION 1. Neither slavery nor involuntary \nservitude, except as a punishment for crime \nwhereof the party shall have been duly con-\nvicted, shall exist within the United States, or \nany place subject to their jurisdiction. \nSECTION 2. Congress shall have power to en-\nforce this article by appropriate legislation. \nPROPOSAL AND RATIFICATION \nThe thirteenth amendment to the Constitution of the \nUnited States was proposed to the legislatures of the \nseveral States by the Thirty-eighth Congress, on the \n31st day of January, 1865, and was declared, in a procla-",
+      "Page V CONSTITUTION OF THE UNITED STATES OF AMERICA—1787 \n11 This clause has been affected by amendment XIII. \nStates, and between a State, or the Citizens \nthereof, and foreign States, Citizens or Subjects. \n2 In all Cases affecting Ambassadors, other \npublic Ministers and Consuls, and those in which \na State shall be Party, the supreme Court shall \nhave original Jurisdiction. In all the other Cases \nbefore mentioned, the supreme Court shall have \nappellate Jurisdiction, both as to Law and Fact, \nwith such Exceptions, and under such Regula-\ntions as the Congress shall make. \n3 The Trial of all Crimes, except in Cases of \nImpeachment, shall be by Jury; and such Trial \nshall be held in the State where the said Crimes \nshall have been committed; but when not com-\nmitted within any State, the Trial shall be at \nsuch Place or Places as the Congress may by \nLaw have directed. \nSECTION. 3.",
+      "PROPOSAL AND RATIFICATION \nThis amendment, being the second of twelve articles \nproposed by the First Congress on Sept. 25, 1789, was de-\nclared by the Archivist of the United States on May 18, \n1992, to have been ratified by the legislatures of 40 of \nthe 50 States. \nThis amendment was ratified by the following States: \nMaryland, December 19, 1789; North Carolina, December \n22, 1789; South Carolina, January 19, 1790; Delaware, \nJanuary 28, 1790; Vermont, November 3, 1791; Virginia, \nDecember 15, 1791; Ohio, May 6, 1873; Wyoming, March \n6, 1978; Maine, April 27, 1983; Colorado, April 22, 1984; \nSouth Dakota, February 21, 1985; New Hampshire, \nMarch 7, 1985; Arizona, April 3, 1985; Tennessee, May 23, \n1985; Oklahoma,"
+    ],
+    "answer": "According to Article XIII, Section 1, the 13th Amendment abolishes slavery and involuntary servitude, except as a punishment for a crime whereof the party shall have been duly convicted.",
+    "refused": false,
+    "seconds": 11.5,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q17",
+    "category": "identifier",
+    "question": "What does Article III establish?",
+    "reference": "Article III vests the judicial power of the United States in one Supreme Court and in inferior courts established by Congress.",
+    "sources": [
+      "ARTICLE. III. \nSECTION. 1. The judicial Power of the United \nStates, shall be vested in one supreme Court, \nand in such inferior Courts as the Congress may \nfrom time to time ordain and establish. The \nJudges, both of the supreme and inferior Courts, \nshall hold their Offices during good Behaviour, \nand shall, at stated Times, receive for their \nServices, a Compensation, which shall not be di-\nminished during their Continuance in Office. \nSECTION. 2.",
+      "ARTICLE [III.] \nNo Soldier shall, in time of peace be quartered \nin any house, without the consent of the Owner, \nnor in time of war, but in a manner to be pre-\nscribed by law. \nARTICLE [IV.] \nThe right of the people to be secure in their \npersons, houses, papers, and effects, against un-\nreasonable searches and seizures, shall not be \nviolated, and no Warrants shall issue, but upon \nprobable cause, supported by Oath or affirma-\ntion, and particularly describing the place to be \nsearched, and the persons or things to be seized. \nARTICLE [V.]",
+      "Page III CONSTITUTION OF THE UNITED STATES OF AMERICA—1787 \n7 This clause has been affected by amendment XVI. \ncises, to pay the Debts and provide for the com-\nmon Defence and general Welfare of the United \nStates; but all Duties, Imposts and Excises shall \nbe uniform throughout the United States; \n2 To borrow Money on the credit of the United \nStates; \n3 To regulate Commerce with foreign Nations, \nand among the several States, and with the In-\ndian Tribes; \n4 To establish an uniform Rule of Naturaliza-\ntion, and uniform Laws on the subject of Bank-\nruptcies throughout the United States; \n5 To coin Money, regulate the Value thereof, \nand of foreign Coin, and fix the Standard of \nWeights and Measures; \n6 To provide for the Punishment of counterfeit-\ning the Securities and current Coin of the \nUnited States; \n7 To establish Post Offices and post Roads; \n8 To promote the Progress of Science and use-\nful Arts,"
+    ],
+    "answer": "According to the provided context, Article III establishes the judicial Power of the United States, vesting it in one supreme Court and inferior Courts as ordained and established by Congress.",
+    "refused": false,
+    "seconds": 9.9,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q18",
+    "category": "identifier",
+    "question": "What does the 26th Amendment guarantee?",
+    "reference": "The 26th Amendment guarantees that citizens eighteen years of age or older cannot be denied the right to vote on account of age.",
+    "sources": [
+      "Doc. \n67–2208, 32 F.R. 3287. \nARTICLE [XXVI.] \nSECTION 1. The right of citizens of the United \nStates, who are eighteen years of age or older, \nto vote shall not be denied or abridged by the \nUnited States or by any State on account of age. \nSEC. 2. The Congress shall have power to en-\nforce this article by appropriate legislation. \nPROPOSAL AND RATIFICATION \nThis amendment was proposed by the Ninety-second \nCongress by Senate Joint Resolution No. 7, which was \napproved by the Senate on Mar. 10, 1971, and by the \nHouse of Representatives on Mar. 23, 1971. It was de-\nclared by the Administrator of General Services on \nJuly 5, 1971, to have been ratified by the legislatures of \n39 of the 50 States. \nThis amendment was ratified by the following States: \nConnecticut, March 23, 1971; Delaware, March 23, 1971; \nMinnesota,",
+      "3, 1961, F.R. Doc. \n61–3017, 26 F.R. 2808. \nARTICLE [XXIV.] \nSECTION 1. The right of citizens of the United \nStates to vote in any primary or other election \nfor President or Vice President, for electors for \nPresident or Vice President, or for Senator or \nRepresentative in Congress, shall not be denied \nor abridged by the United States or any State by \nreason of failure to pay any poll tax or other \ntax. \nSEC. 2. The Congress shall have power to en-\nforce this article by appropriate legislation. \nPROPOSAL AND RATIFICATION \nThis amendment was proposed by the Eighty-seventh \nCongress by Senate Joint Resolution No. 29, which was \napproved by the Senate on Mar. 27, 1962, and by the \nHouse of Representatives on Aug. 27, 1962. It was de-\nclared by the Administrator of General Services on \nFeb.",
+      "1967; Nevada, February 10, \n1967. \nRatification was completed on February 10, 1967. \nThe amendment was subsequently ratified by Con-\nnecticut, February 14, 1967; Montana, February 15, 1967; \nSouth Dakota, March 6, 1967; Ohio, March 7, 1967; Ala-\nbama, March 14, 1967; North Carolina, March 22, 1967; Il-\nlinois, March 22, 1967; Texas, April 25, 1967; Florida, \nMay 25, 1967. \nCERTIFICATION OF VALIDITY \nPublication of the certifying statement of the Ad-\nministrator of General Services that the amendment \nhad become valid was made on Feb. 25, 1967, F.R. Doc. \n67–2208, 32 F.R. 3287. \nARTICLE [XXVI.] \nSECTION 1."
+    ],
+    "answer": "The 26th Amendment guarantees that the right of citizens of the United States, who are eighteen years of age or older, to vote shall not be denied or abridged by the United States or by any State on account of age.",
+    "refused": false,
+    "seconds": 11.8,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "NO",
+    "faithful": false
+  },
+  {
+    "id": "q19",
+    "category": "identifier",
+    "question": "What does Article I, Section 7 say about bills for raising revenue?",
+    "reference": "Bills for raising revenue must originate in the House of Representatives, though the Senate may propose amendments.",
+    "sources": [
+      "SECTION. 7. 1 All Bills for raising Revenue shall \noriginate in the House of Representatives; but \nthe Senate may propose or concur with Amend-\nments as on other Bills. \n2 Every Bill which shall have passed the House \nof Representatives and the Senate, shall, before \nit become a Law, be presented to the President \nof the United States; If he approve he shall sign \nit, but if not he shall return it, with his Objec-\ntions to that House in which it shall have origi-\nnated, who shall enter the Objections at large on \ntheir Journal, and proceed to reconsider it. If \nafter such Reconsideration two thirds of that \nHouse shall agree to pass the Bill, it shall be \nsent, together with the Objections, to the other \nHouse, by which it shall likewise be reconsid-\nered, and if approved by two thirds of that \nHouse, it shall become a Law.",
+      "SECTION. 6. 1 The Senators and Representatives \nshall receive a Compensation for their Services, \nto be ascertained by Law, and paid out of the \nTreasury of the United States.6 They shall in all \nCases, except Treason, Felony and Breach of the \nPeace, be privileged from Arrest during their \nAttendance at the Session of their respective \nHouses, and in going to and returning from the \nsame; and for any Speech or Debate in either \nHouse, they shall not be questioned in any other \nPlace. \n2 No Senator or Representative shall, during \nthe Time for which he was elected, be appointed \nto any civil Office under the Authority of the \nUnited States, which shall have been created, or \nthe Emoluments whereof shall have been \nencreased during such time; and no Person hold-\ning any Office under the United States, shall be \na Member of either House during his Continu-\nance in Office. \nSECTION. 7.",
+      "3 No Bill of Attainder or ex post facto Law \nshall be passed. \n4 No Capitation, or other direct, Tax shall be \nlaid, unless in Proportion to the Census or Enu-\nmeration herein before directed to be taken.7 \n5 No Tax or Duty shall be laid on Articles ex-\nported from any State. \n6 No Preference shall be given by any Regula-\ntion of Commerce or Revenue to the Ports of \none State over those of another: nor shall Ves-\nsels bound to, or from, one State, be obliged to \nenter, clear, or pay Duties in another. \n7 No Money shall be drawn from the Treasury, \nbut in Consequence of Appropriations made by \nLaw; and a regular Statement and Account of \nthe Receipts and Expenditures of all public \nMoney shall be published from time to time."
+    ],
+    "answer": "According to the text, Article I, Section 7, Clause 1 states: \"All Bills for raising Revenue shall originate in the House of Representatives; but the Senate may propose or concur with Amendments as on other Bills.\"",
+    "refused": false,
+    "seconds": 12.8,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q20",
+    "category": "identifier",
+    "question": "What does the 22nd Amendment limit?",
+    "reference": "The 22nd Amendment limits a person to being elected President no more than twice.",
+    "sources": [
+      "Doc. \n67–2208, 32 F.R. 3287. \nARTICLE [XXVI.] \nSECTION 1. The right of citizens of the United \nStates, who are eighteen years of age or older, \nto vote shall not be denied or abridged by the \nUnited States or by any State on account of age. \nSEC. 2. The Congress shall have power to en-\nforce this article by appropriate legislation. \nPROPOSAL AND RATIFICATION \nThis amendment was proposed by the Ninety-second \nCongress by Senate Joint Resolution No. 7, which was \napproved by the Senate on Mar. 10, 1971, and by the \nHouse of Representatives on Mar. 23, 1971. It was de-\nclared by the Administrator of General Services on \nJuly 5, 1971, to have been ratified by the legislatures of \n39 of the 50 States. \nThis amendment was ratified by the following States: \nConnecticut, March 23, 1971; Delaware, March 23, 1971; \nMinnesota,",
+      "The \nproposed amendment, which has been ratified by \n28 States, to date, is as follows: \nJOINT RESOLUTION PROPOSING AN AMENDMENT TO THE  \nCONSTITUTION OF THE UNITED STATES \nResolved by the Senate and House of Representatives of \nthe United States of America in Congress assembled (two- \nthirds of each House concurring therein), That the follow-\ning article is proposed as an amendment to the Con-\nstitution of the United States, which, when ratified by \nthe legislatures of three-fourths of the several States, \nshall be valid to all intents and purposes as a part of \nthe Constitution: \n‘‘ARTICLE—. \n‘‘SECTION 1. The Congress shall have power to limit, \nregulate, and prohibit the labor of persons under eight-\neen years of age. \n‘‘SECTION 2. The power of the several States is unim-\npaired by this article except that the operation of State \nlaws shall be suspended to the extent necessary to give \neffect to legislation enacted by the Congress.’’",
+      "The amendment was rejected (and not subsequently \nratified) by Connecticut and Rhode Island. \nARTICLE [XIX]. \nThe right of citizens of the United States to \nvote shall not be denied or abridged by the \nUnited States or by any State on account of sex. \nCongress shall have power to enforce this arti-\ncle by appropriate legislation. \nPROPOSAL AND RATIFICATION \nThe nineteenth amendment to the Constitution of \nthe United States was proposed to the legislatures of \nthe several States by the Sixty-sixth Congress, on the \n4th of June, 1919, and was declared, in a proclamation \nof the Secretary of State, dated the 26th of August, \n1920, to have been ratified by the legislatures of 36 of \nthe 48 States. The dates of ratification were: Illinois, \nJune 10, 1919 (and that State readopted its resolution of \nratification June 17, 1919); Michigan, June 10, 1919; Wis-\nconsin, June 10, 1919; Kansas, June 16,"
+    ],
+    "answer": "I don't know.",
+    "refused": true,
+    "seconds": 6.9,
+    "correct": false,
+    "judge_reply": null,
+    "faithful": null,
+    "faithful_reply": null
+  },
+  {
+    "id": "q21",
+    "category": "paraphrase",
+    "question": "What is the minimum age to serve in the upper chamber of Congress?",
+    "reference": "A senator must be at least thirty years old.",
+    "sources": [
+      "Doc. \n67–2208, 32 F.R. 3287. \nARTICLE [XXVI.] \nSECTION 1. The right of citizens of the United \nStates, who are eighteen years of age or older, \nto vote shall not be denied or abridged by the \nUnited States or by any State on account of age. \nSEC. 2. The Congress shall have power to en-\nforce this article by appropriate legislation. \nPROPOSAL AND RATIFICATION \nThis amendment was proposed by the Ninety-second \nCongress by Senate Joint Resolution No. 7, which was \napproved by the Senate on Mar. 10, 1971, and by the \nHouse of Representatives on Mar. 23, 1971. It was de-\nclared by the Administrator of General Services on \nJuly 5, 1971, to have been ratified by the legislatures of \n39 of the 50 States. \nThis amendment was ratified by the following States: \nConnecticut, March 23, 1971; Delaware, March 23, 1971; \nMinnesota,",
+      "But if there should remain two or \nmore who have equal Votes, the Senate shall \nchuse from them by Ballot the Vice President. 8 \n4 The Congress may determine the Time of \nchusing the Electors, and the Day on which they \nshall give their Votes; which Day shall be the \nsame throughout the United States. \n5 No Person except a natural born Citizen, or a \nCitizen of the United States, at the time of the \nAdoption of this Constitution, shall be eligible \nto the Office of President; neither shall any Per-\nson be eligible to that Office who shall not have \nattained to the Age of thirty five Years, and \nbeen fourteen Years a Resident within the \nUnited States.",
+      "The \nproposed amendment, which has been ratified by \n28 States, to date, is as follows: \nJOINT RESOLUTION PROPOSING AN AMENDMENT TO THE  \nCONSTITUTION OF THE UNITED STATES \nResolved by the Senate and House of Representatives of \nthe United States of America in Congress assembled (two- \nthirds of each House concurring therein), That the follow-\ning article is proposed as an amendment to the Con-\nstitution of the United States, which, when ratified by \nthe legislatures of three-fourths of the several States, \nshall be valid to all intents and purposes as a part of \nthe Constitution: \n‘‘ARTICLE—. \n‘‘SECTION 1. The Congress shall have power to limit, \nregulate, and prohibit the labor of persons under eight-\neen years of age. \n‘‘SECTION 2. The power of the several States is unim-\npaired by this article except that the operation of State \nlaws shall be suspended to the extent necessary to give \neffect to legislation enacted by the Congress.’’"
+    ],
+    "answer": "I don't know.",
+    "refused": true,
+    "seconds": 5.7,
+    "correct": false,
+    "judge_reply": null,
+    "faithful": null,
+    "faithful_reply": null
+  },
+  {
+    "id": "q22",
+    "category": "paraphrase",
+    "question": "Can a naturalized citizen become head of state?",
+    "reference": "No. Only a natural born citizen (or a citizen at the time the Constitution was adopted) is eligible to be President.",
+    "sources": [
+      "But if there should remain two or \nmore who have equal Votes, the Senate shall \nchuse from them by Ballot the Vice President. 8 \n4 The Congress may determine the Time of \nchusing the Electors, and the Day on which they \nshall give their Votes; which Day shall be the \nsame throughout the United States. \n5 No Person except a natural born Citizen, or a \nCitizen of the United States, at the time of the \nAdoption of this Constitution, shall be eligible \nto the Office of President; neither shall any Per-\nson be eligible to that Office who shall not have \nattained to the Age of thirty five Years, and \nbeen fourteen Years a Resident within the \nUnited States.",
+      "ARTICLE XIV. \nSECTION 1. All persons born or naturalized in \nthe United States, and subject to the jurisdic-\ntion thereof, are citizens of the United States \nand of the State wherein they reside. No State \nshall make or enforce any law which shall \nabridge the privileges or immunities of citizens \nof the United States; nor shall any State deprive \nany person of life, liberty, or property, without \ndue process of law; nor deny to any person with-\nin its jurisdiction the equal protection of the \nlaws. \nSECTION 2. Representatives shall be appor-\ntioned among the several States according to \ntheir respective numbers, counting the whole \nnumber of persons in each State, excluding Indi-\nans not taxed.",
+      "Doc. \n64–1229, 29 F.R. 1715. \nARTICLE [XXV.] \nSECTION 1. In case of the removal of the Presi-\ndent from office or of his death or resignation, \nthe Vice President shall become President. \nSEC. 2. Whenever there is a vacancy in the of-\nfice of the Vice President, the President shall \nnominate a Vice President who shall take office \nupon confirmation by a majority vote of both \nHouses of Congress. \nSEC. 3. Whenever the President transmits to \nthe President pro tempore of the Senate and the \nSpeaker of the House of Representatives his \nwritten declaration that he is unable to dis-\ncharge the powers and duties of his office, and \nuntil he transmits to them a written declaration \nto the contrary, such powers and duties shall be \ndischarged by the Vice President as Acting \nPresident. \nSEC. 4."
+    ],
+    "answer": "According to the text, a naturalized citizen can become the head of state. In Article II, Section 5, it states that \"No Person except a natural born Citizen, or a Citizen of the United States, at the time of the Adoption of this Constitution, shall be eligible to the Office of President;\" However, it does not explicitly state that a naturalized citizen cannot become the head of state. In fact, it seems to imply that a naturalized citizen can become the head of state, as long as they meet the other eligibility requirements (being at least 35 years old and a resident of the United States for at least 14 years).",
+    "refused": false,
+    "seconds": 22.8,
+    "judge_reply": "NO",
+    "correct": false,
+    "faithful_reply": "NO",
+    "faithful": false
+  },
+  {
+    "id": "q23",
+    "category": "paraphrase",
+    "question": "Can the government force me to house troops in my home during peacetime if I don't agree?",
+    "reference": "No. In time of peace, no soldier may be quartered in any house without the owner's consent.",
+    "sources": [
+      "ARTICLE [III.] \nNo Soldier shall, in time of peace be quartered \nin any house, without the consent of the Owner, \nnor in time of war, but in a manner to be pre-\nscribed by law. \nARTICLE [IV.] \nThe right of the people to be secure in their \npersons, houses, papers, and effects, against un-\nreasonable searches and seizures, shall not be \nviolated, and no Warrants shall issue, but upon \nprobable cause, supported by Oath or affirma-\ntion, and particularly describing the place to be \nsearched, and the persons or things to be seized. \nARTICLE [V.]",
+      "2 No State shall, without the Consent of the \nCongress, lay any Imposts or Duties on Imports \nor Exports, except what may be absolutely nec-\nessary for executing it’s inspection Laws: and \nthe net Produce of all Duties and Imposts, laid \nby any State on Imports or Exports, shall be for \nthe Use of the Treasury of the United States; \nand all such Laws shall be subject to the Revi-\nsion and Controul of the Congress. \n3 No State shall, without the Consent of Con-\ngress, lay any Duty of Tonnage, keep Troops, or \nShips of War in time of Peace, enter into any \nAgreement or Compact with another State, or \nwith a foreign Power, or engage in War, unless \nactually invaded, or in such imminent Danger as \nwill not admit of delay. \nARTICLE. II. \nSECTION. 1. 1 The executive Power shall be \nvested in a President of the United States of \nAmerica.",
+      "Under the circumstances of so partial a representation, the com-\nmissioners present agreed upon a report, (drawn by Mr. Hamil-\nton, of New York,) expressing their unanimous conviction that \nit might essentially tend to advance the interests of the Union \nif the States by which they were respectively delegated would \nconcur, and use their endeavors to procure the concurrence of \nthe other States, in the appointment of commissioners to meet \nat Philadelphia on the Second Monday of May following, to take \ninto consideration the situation of the United States; to devise \nsuch further provisions as should appear to them necessary to \nrender the Constitution of the Federal Government adequate to \nthe exigencies of the Union; and to report such an act for that \npurpose to the United States in Congress assembled as, when \nagreed to by them and afterwards confirmed by the Legislatures \nof every State, would effectually provide for the same."
+    ],
+    "answer": "According to Article III of the Constitution, the answer is no. It states: \"No Soldier shall, in time of peace be quartered in any house, without the consent of the Owner...\"",
+    "refused": false,
+    "seconds": 11.5,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "NO",
+    "faithful": false
+  },
+  {
+    "id": "q24",
+    "category": "paraphrase",
+    "question": "Can I be prosecuted again for a crime I was already tried for?",
+    "reference": "No. No person may be put in jeopardy twice for the same offence.",
+    "sources": [
+      "ARTICLE [VI.] \nIn all criminal prosecutions, the accused shall \nenjoy the right to a speedy and public trial, by \nan impartial jury of the State and district \nwherein the crime shall have been committed, \nwhich district shall have been previously ascer-\ntained by law, and to be informed of the nature \nand cause of the accusation; to be confronted \nwith the witnesses against him; to have compul-\nsory process for obtaining witnesses in his favor, \nand to have the Assistance of Counsel for his de-\nfence.",
+      "4 The Vice President of the United States shall \nbe President of the Senate, but shall have no \nVote, unless they be equally divided. \n5 The Senate shall chuse their other Officers, \nand also a President pro tempore, in the Ab-\nsence of the Vice President, or when he shall ex-\nercise the Office of President of the United \nStates. \n6 The Senate shall have the sole Power to try \nall Impeachments. When sitting for that Pur-\npose, they shall be on Oath or Affirmation. \nWhen the President of the United States is \ntried, the Chief Justice shall preside: And no \nPerson shall be convicted without the Concur-\nrence of two thirds of the Members present. \n7 Judgment in Cases of Impeachment shall not \nextend further than to removal from Office, and \ndisqualification to hold and enjoy any Office of \nhonor, Trust or Profit under the United States: \nbut the Party convicted shall nevertheless be \nliable and subject to Indictment, Trial, Judg-\nment and Punishment, according to Law. \nSECTION.",
+      "ARTICLE [V.] \nNo person shall be held to answer for a capital, \nor otherwise infamous crime, unless on a pre-\nsentment or indictment of a Grand Jury, except \nin cases arising in the land or naval forces, or in \nthe Militia, when in actual service in time of \nWar or public danger; nor shall any person be \nsubject for the same offence to be twice put in \njeopardy of life or limb; nor shall be compelled \nin any criminal case to be a witness against \nhimself, nor be deprived of life, liberty, or prop-\nerty, without due process of law; nor shall pri-\nvate property be taken for public use, without \njust compensation. \nARTICLE [VI.]"
+    ],
+    "answer": "No, you cannot be prosecuted again for the same offense. According to Article [V.], \"nor shall any person be subject for the same offence to be twice put in jeopardy of life or limb...\"",
+    "refused": false,
+    "seconds": 12.5,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q25",
+    "category": "paraphrase",
+    "question": "Do I have to give testimony that incriminates me in a criminal case?",
+    "reference": "No. No person can be compelled in a criminal case to be a witness against himself.",
+    "sources": [
+      "ARTICLE [V.] \nNo person shall be held to answer for a capital, \nor otherwise infamous crime, unless on a pre-\nsentment or indictment of a Grand Jury, except \nin cases arising in the land or naval forces, or in \nthe Militia, when in actual service in time of \nWar or public danger; nor shall any person be \nsubject for the same offence to be twice put in \njeopardy of life or limb; nor shall be compelled \nin any criminal case to be a witness against \nhimself, nor be deprived of life, liberty, or prop-\nerty, without due process of law; nor shall pri-\nvate property be taken for public use, without \njust compensation. \nARTICLE [VI.]",
+      "SECTION. 3. 1 Treason against the United \nStates, shall consist only in levying War against \nthem, or in adhering to their Enemies, giving \nthem Aid and Comfort. No Person shall be con-\nvicted of Treason unless on the Testimony of \ntwo Witnesses to the same overt Act, or on Con-\nfession in open Court. \n2 The Congress shall have Power to declare the \nPunishment of Treason, but no Attainder of \nTreason shall work Corruption of Blood, or For-\nfeiture except during the Life of the Person \nattainted. \nARTICLE. IV. \nSECTION. 1. Full Faith and Credit shall be \ngiven in each State to the public Acts, Records, \nand judicial Proceedings of every other State. \nAnd the Congress may by general Laws prescribe \nthe Manner in which such Acts, Records and \nProceedings shall be proved, and the Effect \nthereof. \nSECTION. 2.",
+      "ARTICLE [VI.] \nIn all criminal prosecutions, the accused shall \nenjoy the right to a speedy and public trial, by \nan impartial jury of the State and district \nwherein the crime shall have been committed, \nwhich district shall have been previously ascer-\ntained by law, and to be informed of the nature \nand cause of the accusation; to be confronted \nwith the witnesses against him; to have compul-\nsory process for obtaining witnesses in his favor, \nand to have the Assistance of Counsel for his de-\nfence."
+    ],
+    "answer": "No, you do not have to give testimony that incriminates you in a criminal case. According to Article [VI.], \"nor shall be compelled in any criminal case to be a witness against himself...\"",
+    "refused": false,
+    "seconds": 11.1,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q26",
+    "category": "paraphrase",
+    "question": "What protects my home from being searched by the authorities without good reason?",
+    "reference": "The Fourth Amendment protects against unreasonable searches and seizures and requires warrants to be based on probable cause.",
+    "sources": [
+      "ARTICLE [III.] \nNo Soldier shall, in time of peace be quartered \nin any house, without the consent of the Owner, \nnor in time of war, but in a manner to be pre-\nscribed by law. \nARTICLE [IV.] \nThe right of the people to be secure in their \npersons, houses, papers, and effects, against un-\nreasonable searches and seizures, shall not be \nviolated, and no Warrants shall issue, but upon \nprobable cause, supported by Oath or affirma-\ntion, and particularly describing the place to be \nsearched, and the persons or things to be seized. \nARTICLE [V.]",
+      "ARTICLE XIV. \nSECTION 1. All persons born or naturalized in \nthe United States, and subject to the jurisdic-\ntion thereof, are citizens of the United States \nand of the State wherein they reside. No State \nshall make or enforce any law which shall \nabridge the privileges or immunities of citizens \nof the United States; nor shall any State deprive \nany person of life, liberty, or property, without \ndue process of law; nor deny to any person with-\nin its jurisdiction the equal protection of the \nlaws. \nSECTION 2. Representatives shall be appor-\ntioned among the several States according to \ntheir respective numbers, counting the whole \nnumber of persons in each State, excluding Indi-\nans not taxed.",
+      "ARTICLE [V.] \nNo person shall be held to answer for a capital, \nor otherwise infamous crime, unless on a pre-\nsentment or indictment of a Grand Jury, except \nin cases arising in the land or naval forces, or in \nthe Militia, when in actual service in time of \nWar or public danger; nor shall any person be \nsubject for the same offence to be twice put in \njeopardy of life or limb; nor shall be compelled \nin any criminal case to be a witness against \nhimself, nor be deprived of life, liberty, or prop-\nerty, without due process of law; nor shall pri-\nvate property be taken for public use, without \njust compensation. \nARTICLE [VI.]"
+    ],
+    "answer": "The Fourth Amendment, which is part of ARTICLE [IV.], protects your home from being searched by the authorities without good reason. It states that the right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated.",
+    "refused": false,
+    "seconds": 13.2,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q27",
+    "category": "paraphrase",
+    "question": "Are extremely harsh or inhumane penalties allowed?",
+    "reference": "No. Cruel and unusual punishments may not be inflicted.",
+    "sources": [
+      "ARTICLE [V.] \nNo person shall be held to answer for a capital, \nor otherwise infamous crime, unless on a pre-\nsentment or indictment of a Grand Jury, except \nin cases arising in the land or naval forces, or in \nthe Militia, when in actual service in time of \nWar or public danger; nor shall any person be \nsubject for the same offence to be twice put in \njeopardy of life or limb; nor shall be compelled \nin any criminal case to be a witness against \nhimself, nor be deprived of life, liberty, or prop-\nerty, without due process of law; nor shall pri-\nvate property be taken for public use, without \njust compensation. \nARTICLE [VI.]",
+      "ARTICLE [III.] \nNo Soldier shall, in time of peace be quartered \nin any house, without the consent of the Owner, \nnor in time of war, but in a manner to be pre-\nscribed by law. \nARTICLE [IV.] \nThe right of the people to be secure in their \npersons, houses, papers, and effects, against un-\nreasonable searches and seizures, shall not be \nviolated, and no Warrants shall issue, but upon \nprobable cause, supported by Oath or affirma-\ntion, and particularly describing the place to be \nsearched, and the persons or things to be seized. \nARTICLE [V.]",
+      "SECTION. 2. 1 The Citizens of each State shall \nbe entitled to all Privileges and Immunities of \nCitizens in the several States. \n2 A Person charged in any State with Treason, \nFelony, or other Crime, who shall flee from Jus-\ntice, and be found in another State, shall on De-\nmand of the executive Authority of the State \nfrom which he fled, be delivered up, to be re-\nmoved to the State having Jurisdiction of the \nCrime. \n3 No Person held to Service or Labour in one \nState, under the Laws thereof, escaping into an-\nother, shall, in Consequence of any Law or Regu-\nlation therein, be discharged from such Service \nor Labour, but shall be delivered up on Claim of \nthe Party to whom such Service or Labour may \nbe due.11 \nSECTION. 3."
+    ],
+    "answer": "No, extremely harsh or inhumane penalties are not allowed. The text states that \"No person shall be held to answer for a capital, or otherwise infamous crime, unless on a presentment or indictment of a Grand Jury...\" and also mentions that \"nor shall any person be subject for the same offence to be twice put in jeopardy of life or limb\". This suggests that the Constitution aims to protect individuals from excessive or inhumane punishment.",
+    "refused": false,
+    "seconds": 16.0,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "NO",
+    "faithful": false
+  },
+  {
+    "id": "q28",
+    "category": "paraphrase",
+    "question": "Who takes over if the nation's leader dies?",
+    "reference": "If the President dies, the Vice President becomes President.",
+    "sources": [
+      "Doc. \n64–1229, 29 F.R. 1715. \nARTICLE [XXV.] \nSECTION 1. In case of the removal of the Presi-\ndent from office or of his death or resignation, \nthe Vice President shall become President. \nSEC. 2. Whenever there is a vacancy in the of-\nfice of the Vice President, the President shall \nnominate a Vice President who shall take office \nupon confirmation by a majority vote of both \nHouses of Congress. \nSEC. 3. Whenever the President transmits to \nthe President pro tempore of the Senate and the \nSpeaker of the House of Representatives his \nwritten declaration that he is unable to dis-\ncharge the powers and duties of his office, and \nuntil he transmits to them a written declaration \nto the contrary, such powers and duties shall be \ndischarged by the Vice President as Acting \nPresident. \nSEC. 4.",
+      "If a President shall not have \nbeen chosen before the time fixed for the begin-\nning of his term, or if the President elect shall \nhave failed to qualify, then the Vice President \nelect shall act as President until a President \nshall have qualified; and the Congress may by \nlaw provide for the case wherein neither a Presi-\ndent elect nor a Vice President elect shall have \nqualified, declaring who shall then act as Presi-\ndent, or the manner in which one who is to act \nshall be selected, and such person shall act ac-\ncordingly until a President or Vice President \nshall have qualified. \nSEC. 4. The Congress may by law provide for \nthe case of the death of any of the persons from \nwhom the House of Representatives may choose \na President whenever the right of choice shall \nhave devolved upon them, and for the case of the \ndeath of any of the persons from whom the Sen-\nate may choose a Vice President whenever the \nright of choice shall have devolved upon them. \nSEC. 5.",
+      "3 Every Order, Resolution, or Vote to which \nthe Concurrence of the Senate and House of Rep-\nresentatives may be necessary (except on a ques-\ntion of Adjournment) shall be presented to the \nPresident of the United States; and before the \nSame shall take Effect, shall be approved by \nhim, or being disapproved by him, shall be re-\npassed by two thirds of the Senate and House of \nRepresentatives, according to the Rules and \nLimitations prescribed in the Case of a Bill. \nSECTION. 8. 1 The Congress shall have Power To \nlay and collect Taxes, Duties, Imposts and Ex-"
+    ],
+    "answer": "According to the context, if the nation's leader (the President) dies, the Vice President shall become President (Article [XXV], SECTION 1).",
+    "refused": false,
+    "seconds": 10.6,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q29",
+    "category": "multi_part",
+    "question": "How do the minimum ages for senators and representatives differ?",
+    "reference": "A representative must be at least 25 years old, while a senator must be at least 30.",
+    "sources": [
+      "The Number of Representatives \nshall not exceed one for every thirty Thousand, \nbut each State shall have at Least one Rep-\nresentative; and until such enumeration shall be \nmade, the State of New Hampshire shall be enti-\ntled to chuse three, Massachusetts eight, Rhode- \nIsland and Providence Plantations one, Con-\nnecticut five, New-York six, New Jersey four, \nPennsylvania eight, Delaware one, Maryland \nsix, Virginia ten, North Carolina five, South \nCarolina five, and Georgia three. \n4 When vacancies happen in the Representation \nfrom any State, the Executive Authority thereof \nshall issue Writs of Election to fill such Vacan-\ncies. \n5 The House of Representatives shall chuse \ntheir Speaker and other Officers; and shall have \nthe sole Power of Impeachment. \nSECTION. 3. 1 The Senate of the United States \nshall be composed of two Senators from each \nState, chosen by the Legislature thereof,3 for six \nYears; and each Senator shall have one Vote.",
+      "Doc. \n67–2208, 32 F.R. 3287. \nARTICLE [XXVI.] \nSECTION 1. The right of citizens of the United \nStates, who are eighteen years of age or older, \nto vote shall not be denied or abridged by the \nUnited States or by any State on account of age. \nSEC. 2. The Congress shall have power to en-\nforce this article by appropriate legislation. \nPROPOSAL AND RATIFICATION \nThis amendment was proposed by the Ninety-second \nCongress by Senate Joint Resolution No. 7, which was \napproved by the Senate on Mar. 10, 1971, and by the \nHouse of Representatives on Mar. 23, 1971. It was de-\nclared by the Administrator of General Services on \nJuly 5, 1971, to have been ratified by the legislatures of \n39 of the 50 States. \nThis amendment was ratified by the following States: \nConnecticut, March 23, 1971; Delaware, March 23, 1971; \nMinnesota,",
+      "But if there should remain two or \nmore who have equal Votes, the Senate shall \nchuse from them by Ballot the Vice President. 8 \n4 The Congress may determine the Time of \nchusing the Electors, and the Day on which they \nshall give their Votes; which Day shall be the \nsame throughout the United States. \n5 No Person except a natural born Citizen, or a \nCitizen of the United States, at the time of the \nAdoption of this Constitution, shall be eligible \nto the Office of President; neither shall any Per-\nson be eligible to that Office who shall not have \nattained to the Age of thirty five Years, and \nbeen fourteen Years a Resident within the \nUnited States."
+    ],
+    "answer": "I don't know.",
+    "refused": true,
+    "seconds": 5.8,
+    "correct": false,
+    "judge_reply": null,
+    "faithful": null,
+    "faithful_reply": null
+  },
+  {
+    "id": "q30",
+    "category": "multi_part",
+    "question": "How long must someone have been a citizen to serve in the House compared to the Senate?",
+    "reference": "A representative must have been a citizen for seven years, while a senator must have been a citizen for nine years.",
+    "sources": [
+      "2 No Person shall be a Representative who \nshall not have attained to the Age of twenty five \nYears, and been seven Years a Citizen of the \nUnited States, and who shall not, when elected, \nbe an Inhabitant of that State in which he shall \nbe chosen. \n3 Representatives and direct Taxes shall be ap-\nportioned among the several States which may \nbe included within this Union, according to \ntheir respective Numbers, which shall be deter-\nmined by adding to the whole Number of free \nPersons, including those bound to Service for a \nTerm of Years, and excluding Indians not taxed, \nthree fifths of all other Persons. 2 The actual \nEnumeration shall be made within three Years \nafter the first Meeting of the Congress of the \nUnited States, and within every subsequent \nTerm of ten Years, in such Manner as they shall \nby Law direct.",
+      "But if there should remain two or \nmore who have equal Votes, the Senate shall \nchuse from them by Ballot the Vice President. 8 \n4 The Congress may determine the Time of \nchusing the Electors, and the Day on which they \nshall give their Votes; which Day shall be the \nsame throughout the United States. \n5 No Person except a natural born Citizen, or a \nCitizen of the United States, at the time of the \nAdoption of this Constitution, shall be eligible \nto the Office of President; neither shall any Per-\nson be eligible to that Office who shall not have \nattained to the Age of thirty five Years, and \nbeen fourteen Years a Resident within the \nUnited States.",
+      "The Seats of the Senators of the first Class shall \nbe vacated at the Expiration of the second Year, \nof the second Class at the Expiration of the \nfourth Year, and of the third Class at the Expi-\nration of the sixth Year, so that one third may \nbe chosen every second Year; and if Vacancies \nhappen by Resignation, or otherwise, during the \nRecess of the Legislature of any State, the Exec-\nutive thereof may make temporary Appoint-\nments until the next Meeting of the Legislature, \nwhich shall then fill such Vacancies.4 \n3 No Person shall be a Senator who shall not \nhave attained to the Age of thirty Years, and \nbeen nine Years a Citizen of the United States, \nand who shall not, when elected, be an Inhab-\nitant of that State for which he shall be chosen. \n4 The Vice President of the United States shall \nbe President of the Senate, but shall have no \nVote, unless they be equally divided."
+    ],
+    "answer": "According to the text, to serve in the House, a person must have been a citizen for at least 7 years. To serve in the Senate, a person must have been a citizen for at least 9 years.",
+    "refused": false,
+    "seconds": 12.2,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q31",
+    "category": "multi_part",
+    "question": "What are the age and residency requirements to become President?",
+    "reference": "The President must be at least 35 years old and have been a resident of the United States for fourteen years.",
+    "sources": [
+      "But if there should remain two or \nmore who have equal Votes, the Senate shall \nchuse from them by Ballot the Vice President. 8 \n4 The Congress may determine the Time of \nchusing the Electors, and the Day on which they \nshall give their Votes; which Day shall be the \nsame throughout the United States. \n5 No Person except a natural born Citizen, or a \nCitizen of the United States, at the time of the \nAdoption of this Constitution, shall be eligible \nto the Office of President; neither shall any Per-\nson be eligible to that Office who shall not have \nattained to the Age of thirty five Years, and \nbeen fourteen Years a Resident within the \nUnited States.",
+      "II. \nSECTION. 1. 1 The executive Power shall be \nvested in a President of the United States of \nAmerica. He shall hold his Office during the \nTerm of four Years, and, together with the Vice \nPresident, chosen for the same Term, be elected, \nas follows \n2 Each State shall appoint, in such Manner as \nthe Legislature thereof may direct, a Number of \nElectors, equal to the whole Number of Senators \nand Representatives to which the State may be \nentitled in the Congress: but no Senator or Rep-\nresentative, or Person holding an Office of Trust \nor Profit under the United States, shall be ap-\npointed an Elector. \n3 The Electors shall meet in their respective \nStates, and vote by Ballot for two Persons, of \nwhom one at least shall not be an Inhabitant of \nthe same State with themselves. And they shall",
+      "1970 (after having rejected it on July 1, \n1920); North Carolina, May 6, 1971; Mississippi, March \n22, 1984 (after having rejected it on March 29, 1920). \nARTICLE [XX.] \nSECTION 1. The terms of the President and Vice \nPresident shall end at noon on the 20th day of \nJanuary, and the terms of Senators and Rep-\nresentatives at noon on the 3d day of January, \nof the years in which such terms would have \nended if this article had not been ratified; and \nthe terms of their successors shall then begin. \nSEC. 2. The Congress shall assemble at least \nonce in every year, and such meeting shall begin \nat noon on the 3d day of January, unless they \nshall by law appoint a different day. \nSEC. 3. If, at the time fixed for the beginning \nof the term of the President, the President elect \nshall have died, the Vice President elect shall \nbecome President."
+    ],
+    "answer": "According to the text, the requirements to become President are:\n\n* The person must be a natural born Citizen or a Citizen of the United States at the time of the Adoption of this Constitution.\n* The person must have attained the age of thirty-five years.\n* The person must have been fourteen years a Resident within the United States.",
+    "refused": false,
+    "seconds": 13.6,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q32",
+    "category": "multi_part",
+    "question": "Who makes treaties, and what approval do they need?",
+    "reference": "The President makes treaties with the advice and consent of the Senate, provided two thirds of the senators present concur.",
+    "sources": [
+      "2 He shall have Power, by and with the Advice \nand Consent of the Senate, to make Treaties, \nprovided two thirds of the Senators present con-\ncur; and he shall nominate, and by and with the \nAdvice and Consent of the Senate, shall appoint \nAmbassadors, other public Ministers and Con-\nsuls, Judges of the supreme Court, and all other \nOfficers of the United States, whose Appoint-\nments are not herein otherwise provided for, and \nwhich shall be established by Law: but the Con-\ngress may by Law vest the Appointment of such \ninferior Officers, as they think proper, in the \nPresident alone, in the Courts of Law, or in the \nHeads of Departments. \n3 The President shall have Power to fill up all \nVacancies that may happen during the Recess of \nthe Senate, by granting Commissions which \nshall expire at the End of their next Session. \nSECTION. 3.",
+      "ARTICLE. VI. \n1 All Debts contracted and Engagements en-\ntered into, before the Adoption of this Constitu-\ntion, shall be as valid against the United States \nunder this Constitution, as under the Confed-\neration. \n2 This Constitution, and the Laws of the \nUnited States which shall be made in Pursuance \nthereof; and all Treaties made, or which shall be \nmade, under the Authority of the United States, \nshall be the supreme Law of the Land; and the \nJudges in every State shall be bound thereby, \nany Thing in the Constitution or Laws of any \nState to the Contrary notwithstanding. \n3 The Senators and Representatives before \nmentioned, and the Members of the several \nState Legislatures, and all executive and judi-\ncial Officers, both of the United States and of \nthe several States, shall be bound by Oath or Af-\nfirmation, to support this Constitution; but no \nreligious Test shall ever be required as a Quali-\nfication to any Office or public Trust under the \nUnited States. \nARTICLE. VII.",
+      "8 No Title of Nobility shall be granted by the \nUnited States: And no Person holding any Office \nof Profit or Trust under them, shall, without the \nConsent of the Congress, accept of any present, \nEmolument, Office, or Title, of any kind what-\never, from any King, Prince, or foreign State. \nSECTION. 10. 1 No State shall enter into any \nTreaty, Alliance, or Confederation; grant Let-\nters of Marque and Reprisal; coin Money; emit \nBills of Credit; make any Thing but gold and sil-\nver Coin a Tender in Payment of Debts; pass any \nBill of Attainder, ex post facto Law, or Law im-\npairing the Obligation of Contracts, or grant \nany Title of Nobility."
+    ],
+    "answer": "He shall have Power, by and with the Advice and Consent of the Senate, to make Treaties, provided two thirds of the Senators present concur.",
+    "refused": false,
+    "seconds": 10.6,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q33",
+    "category": "multi_part",
+    "question": "How is the Constitution amended?",
+    "reference": "Amendments are proposed by two thirds of both Houses of Congress, or by a convention called on application of two thirds of the state legislatures, and are ratified by three fourths of the states.",
+    "sources": [
+      "The first ten amendments were rati-\nfied by the following States, and the notifications of ratification \nby the Governors thereof were successively communicated by \nthe President to Congress: New Jersey, November 20, 1789; Mary-\nland, December 19, 1789; North Carolina, December 22, 1789; South \nCarolina, January 19, 1790; New Hampshire, January 25, 1790; \nDelaware, January 28, 1790; New York, February 24, 1790; Penn-\nsylvania, March 10, 1790; Rhode Island, June 7, 1790; Vermont, \nNovember 3, 1791; and Virginia, December 15, 1791. \nRatification was completed on December 15, 1791. \nThe amendments were subsequently ratified by the legisla-\ntures of Massachusetts, March 2, 1939; Georgia, March 18, 1939; \nand Connecticut, April 19, 1939.",
+      "llll \nThe following amendment to the Constitution \nrelating to slavery was proposed by the 2d ses-\nsion of the Thirty-sixth Congress on March 2, \n1861, when it passed the Senate, having pre-\nviously passed the House on February 28, 1861. It \nis interesting to note in this connection that \nthis is the only proposed (and not ratified) \namendment to the Constitution to have been \nsigned by the President. The President’s signa-\nture is considered unnecessary because of the \nconstitutional provision that on the concur-\nrence of two-thirds of both Houses of Congress \nthe proposal shall be submitted to the States for \nratification.",
+      "ARTICLE. V. \nThe Congress, whenever two thirds of both \nHouses shall deem it necessary, shall propose \nAmendments to this Constitution, or, on the Ap-\nplication of the Legislatures of two thirds of the \nseveral States, shall call a Convention for pro-\nposing Amendments, which, in either Case, shall \nbe valid to all Intents and Purposes, as Part of \nthis Constitution, when ratified by the Legisla-\ntures of three fourths of the several States, or \nby Conventions in three fourths thereof, as the \none or the other Mode of Ratification may be \nproposed by the Congress; Provided that no \nAmendment which may be made prior to the \nYear One thousand eight hundred and eight \nshall in any Manner affect the first and fourth \nClauses in the Ninth Section of the first Article; \nand that no State, without its Consent, shall be \ndeprived of its equal Suffrage in the Senate. \nARTICLE. VI."
+    ],
+    "answer": "According to Article V, the Constitution can be amended in two ways:\n\n1. Congress proposes amendments, which are then ratified by the legislatures of three-fourths of the states.\n2. Congress calls a convention for proposing amendments, which are then ratified by the legislatures of three-fourths of the states or by conventions in three-fourths of the states, as proposed by Congress.",
+    "refused": false,
+    "seconds": 16.6,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  },
+  {
+    "id": "q34",
+    "category": "multi_part",
+    "question": "When do the terms of the President and of members of Congress end?",
+    "reference": "The President's and Vice President's terms end at noon on January 20, and senators' and representatives' terms end at noon on January 3.",
+    "sources": [
+      "1970 (after having rejected it on July 1, \n1920); North Carolina, May 6, 1971; Mississippi, March \n22, 1984 (after having rejected it on March 29, 1920). \nARTICLE [XX.] \nSECTION 1. The terms of the President and Vice \nPresident shall end at noon on the 20th day of \nJanuary, and the terms of Senators and Rep-\nresentatives at noon on the 3d day of January, \nof the years in which such terms would have \nended if this article had not been ratified; and \nthe terms of their successors shall then begin. \nSEC. 2. The Congress shall assemble at least \nonce in every year, and such meeting shall begin \nat noon on the 3d day of January, unless they \nshall by law appoint a different day. \nSEC. 3. If, at the time fixed for the beginning \nof the term of the President, the President elect \nshall have died, the Vice President elect shall \nbecome President.",
+      "Thereupon Congress shall decide the \nissue, assembling within forty-eight hours for \nthat purpose if not in session. If the Congress, \nwithin twenty-one days after receipt of the lat-\nter written declaration, or, if Congress is not in \nsession, within twenty-one days after Congress \nis required to assemble, determines by two- \nthirds vote of both Houses that the President is \nunable to discharge the powers and duties of his \noffice, the Vice President shall continue to dis-\ncharge the same as Acting President; otherwise, \nthe President shall resume the powers and du-\nties of his office. \nPROPOSAL AND RATIFICATION \nThis amendment was proposed by the Eighty-ninth \nCongress by Senate Joint Resolution No. 1, which was",
+      "II. \nSECTION. 1. 1 The executive Power shall be \nvested in a President of the United States of \nAmerica. He shall hold his Office during the \nTerm of four Years, and, together with the Vice \nPresident, chosen for the same Term, be elected, \nas follows \n2 Each State shall appoint, in such Manner as \nthe Legislature thereof may direct, a Number of \nElectors, equal to the whole Number of Senators \nand Representatives to which the State may be \nentitled in the Congress: but no Senator or Rep-\nresentative, or Person holding an Office of Trust \nor Profit under the United States, shall be ap-\npointed an Elector. \n3 The Electors shall meet in their respective \nStates, and vote by Ballot for two Persons, of \nwhom one at least shall not be an Inhabitant of \nthe same State with themselves. And they shall"
+    ],
+    "answer": "According to the text, the terms of the President and of members of Congress end at noon on the 20th day of January.",
+    "refused": false,
+    "seconds": 5.4,
+    "judge_reply": "YES",
+    "correct": true,
+    "faithful_reply": "YES",
+    "faithful": true
+  }
+]

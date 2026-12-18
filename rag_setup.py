@@ -1,3 +1,6 @@
+import os
+from dotenv import load_dotenv
+
 from llama_index.core import Settings, VectorStoreIndex
 from llama_index.core.postprocessor import SentenceTransformerRerank
 from llama_index.core.query_engine import RetrieverQueryEngine
@@ -8,6 +11,7 @@ from llama_index.vector_stores.postgres import PGVectorStore
 from llama_index.core import PromptTemplate
 
 
+load_dotenv()
 EMBED_DIM = 768
 
 QA_PROMPT = PromptTemplate(
@@ -27,11 +31,11 @@ def configure_models():
 
 def get_vector_store():
     return PGVectorStore.from_params(
-        database="rag",
-        host="localhost",
-        port="5433",
-        user="rag",
-        password="rag",
+        database=os.getenv("POSTGRES_DB"),
+        host=os.getenv("POSTGRES_HOST"),
+        port=os.getenv("POSTGRES_PORT"),
+        user=os.getenv("POSTGRES_USER"),
+        password=os.getenv("POSTGRES_PASSWORD"),
         table_name="documents",
         embed_dim=EMBED_DIM,
         hybrid_search=False,
@@ -39,11 +43,11 @@ def get_vector_store():
 
 def get_hybrid_vector_store(table_name="documents_hybrid"):
     return PGVectorStore.from_params(
-        database="rag",
-        host="localhost",
-        port="5433",
-        user="rag",
-        password="rag",
+        database=os.getenv("POSTGRES_DB"),
+        host=os.getenv("POSTGRES_HOST"),
+        port=os.getenv("POSTGRES_PORT"),
+        user=os.getenv("POSTGRES_USER"),
+        password=os.getenv("POSTGRES_PASSWORD"),
         table_name=table_name,
         embed_dim=EMBED_DIM,
         hybrid_search=True,

@@ -1,0 +1,206 @@
+[
+  {
+    "id": "q01",
+    "category": "factual",
+    "rank": 3,
+    "hit": true
+  },
+  {
+    "id": "q02",
+    "category": "factual",
+    "rank": 3,
+    "hit": true
+  },
+  {
+    "id": "q03",
+    "category": "factual",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q04",
+    "category": "factual",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q05",
+    "category": "factual",
+    "rank": 3,
+    "hit": true
+  },
+  {
+    "id": "q06",
+    "category": "factual",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q07",
+    "category": "factual",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q08",
+    "category": "factual",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q09",
+    "category": "factual",
+    "rank": 2,
+    "hit": true
+  },
+  {
+    "id": "q10",
+    "category": "factual",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q11",
+    "category": "factual",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q12",
+    "category": "factual",
+    "rank": null,
+    "hit": false
+  },
+  {
+    "id": "q13",
+    "category": "identifier",
+    "rank": 2,
+    "hit": true
+  },
+  {
+    "id": "q14",
+    "category": "identifier",
+    "rank": 3,
+    "hit": true
+  },
+  {
+    "id": "q15",
+    "category": "identifier",
+    "rank": 3,
+    "hit": true
+  },
+  {
+    "id": "q16",
+    "category": "identifier",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q17",
+    "category": "identifier",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q18",
+    "category": "identifier",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q19",
+    "category": "identifier",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q20",
+    "category": "identifier",
+    "rank": null,
+    "hit": false
+  },
+  {
+    "id": "q21",
+    "category": "paraphrase",
+    "rank": null,
+    "hit": false
+  },
+  {
+    "id": "q22",
+    "category": "paraphrase",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q23",
+    "category": "paraphrase",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q24",
+    "category": "paraphrase",
+    "rank": 3,
+    "hit": true
+  },
+  {
+    "id": "q25",
+    "category": "paraphrase",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q26",
+    "category": "paraphrase",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q27",
+    "category": "paraphrase",
+    "rank": null,
+    "hit": false
+  },
+  {
+    "id": "q28",
+    "category": "paraphrase",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q29",
+    "category": "multi_part",
+    "rank": null,
+    "hit": false
+  },
+  {
+    "id": "q30",
+    "category": "multi_part",
+    "rank": 3,
+    "hit": true
+  },
+  {
+    "id": "q31",
+    "category": "multi_part",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q32",
+    "category": "multi_part",
+    "rank": 1,
+    "hit": true
+  },
+  {
+    "id": "q33",
+    "category": "multi_part",
+    "rank": 3,
+    "hit": true
+  },
+  {
+    "id": "q34",
+    "category": "multi_part",
+    "rank": 1,
+    "hit": true
+  }
+]
