@@ -1,5 +1,6 @@
 from llama_index.core import Settings, VectorStoreIndex
 from llama_index.core.postprocessor import SentenceTransformerRerank
+from llama_index.core.query_engine import RetrieverQueryEngine
 from llama_index.core.retrievers import QueryFusionRetriever
 from llama_index.embeddings.huggingface import HuggingFaceEmbedding
 from llama_index.llms.ollama import Ollama
@@ -56,6 +57,11 @@ def build_pool_retriever(table_name, candidates=10):
     hybrid = QueryFusionRetriever([dense, keyword], similarity_top_k=candidates, num_queries=1, mode="reciprocal_rerank",
                                   use_async=False)
     return hybrid
+
+def build_query_engine(table_name):
+    retriever = build_pool_retriever(table_name="documents_hybrid_256")
+    reranker = get_reranker()
+    return RetrieverQueryEngine.from_args(retriever=retriever, node_postprocessors=[reranker],text_qa_template=QA_PROMPT)
 
 def get_reranker(top_n=3):
     return SentenceTransformerRerank(model="BAAI/bge-reranker-base", top_n=top_n)

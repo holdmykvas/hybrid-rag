@@ -5,11 +5,8 @@ from fastapi import FastAPI
 from llama_index.core.query_engine import RetrieverQueryEngine
 from pydantic import BaseModel
 
-
 rag_setup.configure_models()
-retriever = rag_setup.build_pool_retriever(table_name="documents_hybrid_256")
-reranker = rag_setup.get_reranker()
-query_engine = RetrieverQueryEngine.from_args(retriever=retriever, node_postprocessors=[reranker], text_qa_template=rag_setup.QA_PROMPT)
+query_engine = rag_setup.build_query_engine("documents_hybrid_256")
 
 class Query(BaseModel):
     question: str
